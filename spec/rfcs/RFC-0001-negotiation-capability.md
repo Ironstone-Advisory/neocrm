@@ -4,7 +4,7 @@
 | --- | --- |
 | Author and concept originator | Rob Tyrie, Ironstone Advisory |
 | Drafting | Prepared with Claude (AI-assisted) from the product owner's request of 2026-12-17; not yet reviewed by the owner |
-| Version | 0.1 |
+| Version | 0.2 |
 | Proposed on | 2026-12-17 |
 | Status | **Proposed.** No authority until the product owner records a decision. See [RFC authority](README.md#authority). |
 | Implementation status | NotStarted |
@@ -14,7 +14,7 @@
 
 ## 1. Summary
 
-Most deals that get far enough end up in the same room: the one where price, terms and scope get traded. NeoCRM has nothing for that room today. This RFC proposes a **negotiation capability** that the methodology packs call into at the negotiation stage of a deal, rather than a seventh methodology pack.
+Many B2B deals that get far enough end up in the same room: the one where price, terms and scope get traded. NeoCRM gives a rep no guidance for that room today, and decision D06 keeps the trading itself outside NeoCRM. This RFC proposes a **negotiation capability** that the methodology packs call into when a deal reaches negotiation (defined in section 4.1), rather than a seventh methodology pack.
 
 The capability works through **micro strategies**: small, named plays that fire when specific deal signals appear. Four families are proposed, each grounded in a source the product owner chose:
 
@@ -29,7 +29,7 @@ One design question is left open on purpose (section 7): does the capability **c
 
 **Why write it now.** The methodology packs (FR-METHOD-001, Proposed) give NeoCRM a shared vocabulary for qualification, plays and account plans. As drafted so far, they describe how to qualify and run a deal; none defines how the negotiation itself should run, though some touch it (MEDDPICC's paper process, for example). FR-METHOD-001 lets a pack contribute plays, so without a shared seam each pack could contribute its own negotiation plays, with advice that conflicts and no rule for which wins. Our judgment, not a measured finding, is that designing the seam once, before the packs are built, costs less than reconciling several partial versions later.
 
-**Why not build it yet.** NeoCRM's only executable evidence is CAP-001 and the read-only EXP-001 reference path. EXP-001's live and human evidence is still pending. A negotiation capability depends on things EXP-001 is meant to prove first: that NeoCRM can assemble trustworthy, evidence-bound relationship context, and that people find it useful. Building a seventh moving part before the first one is proven turns a design into a museum.
+**Why not build it yet.** NeoCRM's only executable evidence is CAP-001 and the read-only EXP-001 reference path. EXP-001's live and human evidence is still pending. A negotiation capability depends on things EXP-001 is meant to prove first: that NeoCRM can assemble trustworthy, evidence-bound relationship context, and that people find it useful. Building another layer on top of an unproven base risks a carefully specified feature that nothing can run or test.
 
 ## 3. What this RFC does not do
 
@@ -46,12 +46,15 @@ A methodology pack answers "how do we run and judge this deal?" Negotiation answ
 
 So the proposal is a capability with its own versioned plays, which any workflow may invoke when a deal reaches negotiation. It reads the active pack's outputs; it never changes them.
 
+**When a deal reaches negotiation.** Pipelines name their stages differently, so the capability does not depend on one stage name. It becomes active when either of two things happens: the deal enters the stage a team has mapped to negotiation, or a trading signal appears, such as the buyer's first counter-offer or procurement sending its own terms. Two preparation plays, the seller's backup plan (section 5.1) and the concession plan (section 5.4), may run one stage earlier, because both must exist before talks start. No other play runs before the capability is active.
+
 ### 4.2 How the packs hand off
 
 FR-METHOD-001 says a pack may extend attributes but must not add, remove or reorder steps, and that every workflow must run unchanged with no pack active. The negotiation capability respects both rules:
 
 - **No pack active.** The capability still works from canonical objects alone: the Opportunity or Deal, its Commitments and CommitmentCandidates, its Signals and Insights, and the rep's own inputs.
 - **Pack active.** The pack's outputs become extra evidence the capability can read. For example, MEDDPICC's paper-process and economic-buyer dimensions tell it who signs and how procurement works; LAMP's political map tells it where power sits in a large account; Challenger's buying-group roles tell it who is mobilizing and who is blocking; SPICED's critical event tells it whether a deadline is real.
+- **Overlap with Challenger.** Challenger's "take control" step includes holding firm in commercial negotiation. The Challenger pack drafts no commercial positions and leaves pricing, discounts and terms to people (D06), so the two do not conflict: when both are active, the capability's plays are the only negotiation plays shown, and Challenger's reframe and buying-group roles feed them as evidence.
 - **Overlap with JOLT.** The JOLT Effect pack already addresses customer indecision. Indecision (the buyer cannot choose) and deadlock (both sides have chosen and the positions do not meet) need different responses. The capability should fire deadlock plays only when the evidence shows a gap between positions, and defer to the JOLT pack when the evidence shows indecision. Where the evidence is ambiguous, both readings are shown side by side, following FR-METHOD-001's rule that NeoCRM does not average methodologies.
 
 ### 4.3 Reuse before new objects
@@ -73,9 +76,11 @@ At most one new concept is proposed: a **concession ledger**, a view over the Co
 
 Each family is a set of plays. Each play names the signals that fire it, the evidence it must show, what it recommends, and when it must stay silent. The descriptions of sources below are this RFC's interpretations, not quotations.
 
+**A note on thresholds.** Numbers and qualifiers in this section ("a large difference in size", "repeatedly", "unusually high effort", and in section 4.3 "14 days") are illustrative. No threshold has been derived from data. On acceptance, each would be set from a team's own deal history and versioned with its play (open question 4).
+
 ### 5.1 Power gap
 
-**Source.** Peter D. Johnston, *Negotiating with Giants: Get What You Want Against the Odds* (Negotiation Press, 2008; later editions). Interpreted here, from the book's own outline of its strategies, as: the smaller side improves its odds by building credible backup plans and coalitions before it needs them, by choosing the conditions under which it tries to influence the larger party, by using the larger party's strengths while guarding its own weak points, by structuring deals to create value for both sides, by changing the game when the current one cannot be won, and by making sure the larger party follows through on what it commits to.
+**Source.** Peter D. Johnston, *Negotiating with Giants: Get What You Want Against the Odds* (Negotiation Press, 2008; later editions). Interpreted here from a selection of the twelve things the book's own site says it teaches: the smaller side improves its odds by building credible backup plans and coalitions before it needs them, by choosing the conditions under which it tries to influence the larger party, by turning both the larger party's strengths and its own apparent weaknesses to advantage, by structuring deals to create as much value as possible, by changing the game to raise its odds, and by making sure the larger party lives up to its commitments. The book also covers mindset, getting into large organizations, protecting ideas and using the media; this RFC does not draw on those.
 
 **Signals that may fire it.** A large difference in size or revenue between buyer and seller; a single-threaded deal with one buyer contact; procurement entering late with standard terms; the seller having no comparable alternative deal in its pipeline; the buyer stating it has alternatives.
 
@@ -100,8 +105,8 @@ Each family is a set of plays. Each play names the signals that fire it, the evi
 **Signals that may fire it.**
 
 - *Anchoring.* The buyer stated a number first and the seller's counter moved toward it without a stated reason.
-- *Loss aversion and framing.* The seller is about to give a concession to avoid "losing" a deal whose expected value has not changed.
-- *Sunk cost.* A deal with unusually high seller effort to date is getting larger discounts than comparable deals.
+- *Loss aversion and framing.* The rep records a proposed concession in the concession plan, and the stated reason is fear of losing the deal while nothing recorded about the deal's value or likelihood has changed. NeoCRM can only see this when the rep records the concession before making it.
+- *Sunk cost.* A deal with unusually high seller effort to date is getting larger discounts than comparable deals of similar size and segment. Larger, more complex deals often earn larger discounts for good reasons, so the Insight must show that as counter-evidence.
 
 **What plays recommend.** Name the bias to the rep, show the evidence, and suggest a check: re-derive the counter from the value case rather than the buyer's number; compare the proposed discount with comparable closed deals; ask whether the concession would be made if the past effort were zero.
 
@@ -109,9 +114,7 @@ Each family is a set of plays. Each play names the signals that fire it, the evi
 
 ### 5.4 Concession pacing
 
-**Sources.** No single book. This family draws on the sources above: Kahneman's research on anchoring and loss aversion explains why the size and order of concessions carry information, and Johnston's insistence on backup plans built in advance explains why the trade plan should exist before talks start.
-
-**A note on thresholds.** Numbers and qualifiers in this RFC ("14 days", "repeatedly", "unusually high effort") are illustrative. No threshold has been derived from data. On acceptance, each would be set from a team's own deal history and versioned with its play (open question 4).
+**Sources.** No single book. This family draws on the sources above. Anchoring research (Tversky and Kahneman, 1974) suggests early numbers pull later judgments toward them, which is one reason first offers and early concessions matter. Johnston's advice to build backup plans in advance is the reason the trade plan should exist before talks start. That the size and order of concessions also signal something to the other side is this RFC's working assumption from negotiation practice, not a finding of the cited research, and should be checked against negotiation research before plays are written.
 
 **What it does.** Before negotiation, the rep records what can be traded, in what order, and what each item should be traded for. During negotiation, the concession ledger compares what has been given with that plan. Plays fire when a concession is given with nothing asked in return, when concessions are getting larger rather than smaller, when the plan's floor is approached, or when a concession is made on an item the buyer never asked about.
 
@@ -151,10 +154,14 @@ The capability explains, recommends and rehearses. The rep reads the play, decid
 The capability drafts the move itself (a counter-proposal email, a give-and-get trade, a revised order of topics) and the rep approves, edits or rejects it.
 
 - **Autonomy level.** Level 2 (draft actions for a human to approve).
-- **Write authority.** Draft-only for anything external. Under D06, every outbound negotiation move would need **exact approval of the exact text and numbers**, in the same spirit as the binding deletion rule: a time-bounded WriteGrant (ADR-0016) could cover internal records such as concession-ledger entries, but should never pre-authorize a price, discount or term. The action gateway that would enforce this does not exist yet.
+- **Write authority.** Draft-only for anything external. Under D06, every outbound negotiation move would need **exact approval of the exact text and numbers**, in the same spirit as the decision register's binding deletion rule, which requires a fresh, exact human authorization for each deletion: a time-bounded WriteGrant (ADR-0016) could cover internal records such as concession-ledger entries, but should never pre-authorize a price, discount or term. The action gateway that would enforce this does not exist yet.
 - **Level 3 is not on the table.** A concession, once sent, cannot be unsaid. Negotiation moves are neither low-risk nor reversible, so they never qualify for Level 3 under SAFE-AUTO-001 without superseding D06.
 - **What it is good at.** It removes the gap between advice and action, and the approve, edit or reject record is a clean measure of usefulness.
 - **What it costs.** It needs the governed action path, draft workspaces and exact-approval enforcement, none of which is built. It also raises the stakes of a wrong play: a well-written wrong draft is more persuasive than a wrong suggestion.
+
+### What both options share
+
+Both options need the same signal detection, play content and evidence display, and both are gated on EXP-001. Option B adds the governed action path, draft workspaces and exact-approval enforcement on top. Choosing A first does not rule out B later; choosing B first means A's work is a subset of it.
 
 ### A middle path, noted but not proposed
 
@@ -209,4 +216,5 @@ Within NeoCRM: [decision register](../product/decision-register.md) (D03, D06, D
 
 | Version | Date | Change |
 | --- | --- | --- |
-| 0.1 | 2026-12-17 | First Proposed draft. Skeptical review (Rob Tyrie's rigor rubric) run before publication as the pre-publication check; its three top fixes applied. The Bullshit Compass master prompt itself was not available to this run. See [review record](reviews/RFC-0001-skeptical-review-v0.1.md). |
+| 0.1 | 2026-12-17 | First Proposed draft. Skeptical review (Rob Tyrie's rigor rubric) run as a first check; its three top fixes applied. The Bullshit Compass master prompt was not available to that run. See [review record](reviews/RFC-0001-skeptical-review-v0.1.md). |
+| 0.2 | 2026-12-18 | Bullshit Compass v2 master review prompt v1.2 run on v0.1, all twelve dimensions (self-review by the drafting AI). Eight findings repaired: the Johnston description now follows the book's own list more closely, the concession-pacing rationale no longer credits Kahneman with a claim his research does not make, the point at which the capability becomes active is defined, the Challenger overlap is named, threshold caveats moved up, two bias signals made testable, the opening claim narrowed, and the shared work between options stated. See [Compass record](../../research/compass/2026-12-18-rfc-0001-negotiation.md). |

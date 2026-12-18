@@ -21,4 +21,4 @@ Each RFC carries its own version number. A material change to a Proposed RFC bum
 
 | RFC | Title | Status | Version |
 | --- | --- | --- | --- |
-| [RFC-0001](RFC-0001-negotiation-capability.md) | Negotiation capability: signal-fired micro strategies | Proposed | 0.1 |
+| [RFC-0001](RFC-0001-negotiation-capability.md) | Negotiation capability: signal-fired micro strategies | Proposed | 0.2 |

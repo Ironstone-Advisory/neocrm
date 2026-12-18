@@ -2,7 +2,7 @@
 
 Document type: design proposal (RFC), scored as theoretical work. Published: not yet; reviewed as a draft on 2026-12-17, before its first push.
 
-Method: Rob Tyrie's skeptical-review rubric (five dimensions, 0 to 20 each), run by Claude as the pre-publication check under Rob's rule that nothing goes public until a skeptical pass has run on it. The Bullshit Compass master prompt was not available to this run, so this record does not claim a Compass review in that narrower sense. This is an LLM review and can be wrong, especially where confidence is low.
+Method: Rob Tyrie's skeptical-review rubric (five dimensions, 0 to 20 each), run by Claude as the pre-publication check under Rob's rule that nothing goes public until a skeptical pass has run on it. The Bullshit Compass master prompt was not available to this run, so this record does not claim a Compass review in that narrower sense. The Compass master review prompt v1.2 was run later, on 2026-12-18; see the [Compass record](../../../research/compass/2026-12-18-rfc-0001-negotiation.md). This is an LLM review and can be wrong, especially where confidence is low.
 
 **56/100 (both passes 56), Borderline.** Overall confidence 0.70. As a design proposal the RFC is coherent, honest about its limits and well tied to NeoCRM's existing decisions; it scores Borderline because it carries no evidence and its experiment plan is a sketch. For an RFC that is expected: the score means "not evidence yet," not "not useful." It does the job it was written for: it frames the design, keeps the build gated on EXP-001, and leaves the coach-or-proposer decision with the product owner.
 
