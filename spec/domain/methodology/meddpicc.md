@@ -53,6 +53,14 @@ None by default. A tenant may add explicit disqualifiers (for example, no budget
 - **Permitted:** deal planning, next-step selection, account plans, services scoping handoffs, coaching conversations the seller has opted into.
 - **Prohibited:** individual performance evaluation, compensation, ranking sellers, or any employment decision (SAFE-SURVEIL-001). Aggregate, de-identified gap patterns may inform enablement content.
 
+## Variants
+
+MEDDIC (the six original dimensions) is its own pack, [QD-002](meddic.md), with identical definitions. MEDDICC and MEDDPIC run as this pack with Paper process or Competition switched off; a switched-off dimension is removed from the assessment, never recorded as Missing.
+
+## Source and credit
+
+MEDDIC is generally credited to Dick Dunkel and Jack Napoli at PTC in the 1990s; Paper process and Competition were added by later practitioners. No single owner publishes a canonical text, so this pack describes the framework in NeoCRM's own words. NeoCRM is not affiliated with or endorsed by anyone who teaches or certifies MEDDIC or MEDDPICC.
+
 ## Traceability
 
 FR-QUALIFY-001 · D22 · EXP-018 · EXP-019

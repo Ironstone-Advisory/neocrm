@@ -1,6 +1,6 @@
 # Sales methodology packs
 
-**Status:** Proposed (2026-10-25). Planned implementation; no evidence yet. Governing requirement: FR-METHOD-001 in [proposed requirements](../../requirements/proposed-2026-10-25.md).
+**Status:** Proposed (2026-10-25; roster extended 2026-12-17). Planned implementation; no evidence yet. Governing requirement: FR-METHOD-001 in [proposed requirements](../../requirements/proposed-2026-10-25.md).
 
 NeoCRM is sales-methodology independent. The base workflows, objects, authority and stops are the same whether a team sells with MEDDPICC, Challenger or nothing written down at all. A methodology arrives as a **pack**: versioned data that extends attributes. It never changes the workflow.
 
@@ -33,15 +33,39 @@ When two active packs disagree, both readings are shown with their evidence. Neo
 
 | Pack | Source | Extends | Status |
 | --- | --- | --- | --- |
-| [MEDDIC / MEDDPICC](meddpicc.md) | Dunkel and Napoli, PTC, 1990s; Paper process and Competition added later | QualificationDefinition | Proposed reference instance (QD-001) |
+| [MEDDPICC](meddpicc.md) | Dunkel and Napoli, PTC, 1990s; Paper process and Competition added later | QualificationDefinition | Proposed reference instance (QD-001) |
+| [MEDDIC](meddic.md) | Dunkel and Napoli, PTC, 1990s | QualificationDefinition; the six original dimensions, same definitions as QD-001 | Proposed pack (QD-002) |
+| [SPICED](spiced.md) | Winning by Design | QualificationDefinition: situation, pain, impact, critical event, decision; its owner positions it across the customer journey | Proposed pack (QD-003) |
+| [The Challenger Sale](challenger.md) | Dixon and Adamson, 2011; *The Challenger Customer*, 2015 | Buying-group roles (Mobilizer, Talker, Blocker) with evidence; reframe Insights; insight-led conversation play | Proposed pack (CH-001) |
+| [The JOLT Effect](jolt.md) | Dixon and McKenna, 2022 | Opportunity indecision band and signals; JOLT play | Proposed pack (JL-001) |
+| [LAMP (Large Account Management Process)](lamp.md) | Miller and Heiman; now Korn Ferry | Account plan sections: field of play, situation, buy-sell hierarchy, charter, investments, single sales objectives; strategic players | Proposed pack (LA-001); layering open (OD-METHOD-001) |
 | Crossing the Chasm | Geoffrey Moore, 1991 | Account and Relationship Insights: adopter segment, beachhead fit, whole-product gaps; feeds marketing intent and campaign workflows | Planned stub |
 | Consultative Selling | Mack Hanan, 1970 | CustomerNeed and ValueHypothesis: quantified customer profit-improvement case | Planned stub |
 | The Trusted Advisor | Maister, Green and Galford, 2000 | Opt-in seller self-reflection rubric on the trust equation; relationship-history prompts. Never a score of the customer's trust | Planned stub |
-| LAMP (Large Account Management Process) | Miller Heiman | Account plan sections: account situation, goals and strategies, investment, political map | Planned stub |
-| The Challenger Sale | Dixon and Adamson, 2011 | Buying-group role vocabulary (Mobilizer, Talker, Blocker) with evidence; commercial-teaching play | Planned stub |
-| The JOLT Effect | Dixon and McKenna, 2022 | Opportunity Insights for customer indecision (valuation, information, outcome uncertainty) and a JOLT play | Planned stub |
 
-Stubs become packs one at a time, each with a definition file shaped like [meddpicc.md](meddpicc.md): purpose, dimensions or attributes, evidence rules, states, expiry, permitted and prohibited use, traceability.
+Stubs become packs one at a time, each with a definition file shaped like [meddpicc.md](meddpicc.md): purpose, dimensions or attributes, evidence rules, states, expiry, permitted and prohibited use, source and credit, traceability.
+
+**IDs.** A pack that only extends a QualificationDefinition keeps a QD number. A pack that extends several points gets a pack ID (CH, JL, LA) with one suffix per extension instance, so `JL-001.S` is the JOLT ScoreDefinition and `JL-001.P` its play.
+
+**Names and credit.** Methodology names belong to their owners, some as registered marks. Each pack credits its source, describes the method in NeoCRM's own words and copies no published text or worksheet. NeoCRM is not affiliated with or endorsed by any methodology owner.
+
+## How the packs fit together (proposed reading)
+
+The packs do different jobs, so a team can run more than one without conflict:
+
+- **Qualify the deal:** MEDDIC, MEDDPICC or SPICED. A team would normally pick one per opportunity; running two is allowed, and their readings are shown side by side.
+- **Work the buying group and the conversation:** Challenger roles and play.
+- **Unstick a stalled decision:** JOLT signal and play.
+- **Plan the account:** LAMP.
+
+Where two active packs read the same evidence differently (for example a MEDDPICC Champion and a Challenger Talker on the same person), both readings are shown with their evidence, per FR-METHOD-001.
+
+## Open decisions
+
+These are recorded here and in the pull request that introduced them. Nothing below is settled until the product owner records a decision.
+
+- **OD-METHOD-001: is LAMP a layer or a peer?** Option A: LAMP is the account layer, and deal-level assessments under MEDDIC, MEDDPICC or SPICED roll up into it through single sales objectives (a rollup view, no new steps). Option B: LAMP is a peer pack like the others, and the link to opportunities is a reference only. Both fit FR-METHOD-001. Option A gives account reviews one view of every deal's evidence, but needs a rollup view and a rule for showing deals qualified under different packs side by side. Option B is simpler and keeps packs fully independent, but an account plan then shows its deals as links, not as rolled-up evidence. The LAMP pack is written to work under either.
+- **OD-METHOD-002: MEDDPIC or MEDDPICC.** The product owner's note listed "MEDDIC and MEDDPIC". MEDDPICC (with Competition) is the repository's reference pack; MEDDPIC (without Competition) is a recognised variant and is supported as QD-001 with Competition switched off. Confirm which is meant to be first-class.
 
 ## Evidence plan
 
