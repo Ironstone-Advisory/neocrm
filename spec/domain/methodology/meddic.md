@@ -31,7 +31,7 @@ The family has grown letters over the years. NeoCRM treats each variant as a dim
 | --- | --- | --- |
 | MEDDIC | The six above | QD-002 (this pack) |
 | MEDDICC | Adds Competition | QD-001 with Paper process switched off |
-| MEDDPIC | Adds Paper process | QD-001 with Competition switched off (see open decision OD-METHOD-002 in the [pack README](README.md)) |
+| MEDDPIC | Adds Paper process | QD-001 with Competition switched off; MEDDPICC is first-class (decision OD-METHOD-002 in the [pack README](README.md)) |
 | MEDDPICC | Adds both | QD-001 |
 
 Switching a dimension off removes it from the assessment. It never records the dimension as Missing.

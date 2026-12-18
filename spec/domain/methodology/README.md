@@ -65,7 +65,10 @@ Where two active packs read the same evidence differently (for example a MEDDPIC
 These are recorded here and in the pull request that introduced them. Nothing below is settled until the product owner records a decision.
 
 - **OD-METHOD-001: is LAMP a layer or a peer?** Option A: LAMP is the account layer, and deal-level assessments under MEDDIC, MEDDPICC or SPICED roll up into it through single sales objectives (a rollup view, no new steps). Option B: LAMP is a peer pack like the others, and the link to opportunities is a reference only. Both fit FR-METHOD-001. Option A gives account reviews one view of every deal's evidence, but needs a rollup view and a rule for showing deals qualified under different packs side by side. Option B is simpler and keeps packs fully independent, but an account plan then shows its deals as links, not as rolled-up evidence. The LAMP pack is written to work under either.
-- **OD-METHOD-002: MEDDPIC or MEDDPICC.** The product owner's note listed "MEDDIC and MEDDPIC". MEDDPICC (with Competition) is the repository's reference pack; MEDDPIC (without Competition) is a recognised variant and is supported as QD-001 with Competition switched off. Confirm which is meant to be first-class.
+
+## Decided
+
+- **OD-METHOD-002: MEDDPIC or MEDDPICC. Decided 2026-12-18: MEDDPICC.** The product owner's note listed "MEDDIC and MEDDPIC"; the product owner confirmed MEDDPICC was meant. MEDDPICC (QD-001, with Competition) stays the first-class reference pack, alongside MEDDIC (QD-002). MEDDPIC remains possible as QD-001 with Competition switched off, as a team configuration, not a pack of its own.
 
 ## Evidence plan
 

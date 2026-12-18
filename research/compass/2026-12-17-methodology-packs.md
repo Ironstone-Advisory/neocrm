@@ -61,7 +61,7 @@ Each pack names exactly which extension points it touches; states evidence rules
 ## F. Questions that would change this review
 
 1. Does Korn Ferry's LAMP material define "field of play" the way D5 reads it?
-2. Which MEDDIC variant should be first-class: MEDDPIC or MEDDPICC (OD-METHOD-002)?
+2. Which MEDDIC variant should be first-class: MEDDPIC or MEDDPICC (OD-METHOD-002)? Answered 2026-12-18 by the product owner: MEDDPICC. No finding above changes.
 3. Is LAMP the account layer or a peer pack (OD-METHOD-001)?
 4. Will an independent reviewer (Dot, or Rob running the Compass prompt himself) reach the same profile?
 
