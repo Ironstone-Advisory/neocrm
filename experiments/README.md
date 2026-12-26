@@ -32,6 +32,6 @@ Experiment identifiers have one meaning across the repository. Plans, demonstrat
 
 [`archive/pre-canonical-staging/`](archive/pre-canonical-staging/README.md) preserves the earlier staged CRM/chat/context documents and their former conflicting IDs. Those filenames are historical labels only.
 
-Every experiment follows [`template.md`](template.md), preregisters hypotheses/measures/stop rules, protects identifiable data, records negative/inconclusive results, and links claims only to evidence of the correct scope.
+Every experiment must follow [`template.md`](template.md), preregister hypotheses/measures/stop rules before any live run, protect identifiable data, record negative/inconclusive results, and link claims only to evidence of the correct scope.
 
 EXP-013 through EXP-025 follow the A-E evidence gates in EVAL-004. Accepted specifications are not implemented experiments. CAP-001 and EXP-001 remain read-only. EXP-015 and EXP-016 are the first Planned write experiments and require typed time-bounded grants; every deletion in any experiment requires a fresh exact human authorization for its immutable target list.

@@ -8,7 +8,7 @@
 
 The competitive research supports a broad future portfolio, but it does not justify turning v0.1 into a complete sales, marketing, service, commerce, or analytics suite.
 
-The current architecture is directionally correct. NeoCRM already defines the relationship, context, evidence, policy, action, outcome, and learning primitives that incumbents are now assembling inside proprietary platforms. Its weakness is the operational layer between those abstractions and a usable business motion. Generic Goal, Plan, Signal, Insight, Action, and AuditEvent objects are not by themselves a sequence, forecast, archive, experiment, success plan, or agent-value ledger.
+The current architecture is directionally correct. NeoCRM specifies relationship, context, evidence, policy, action, outcome, and learning primitives similar to those incumbents now ship inside proprietary platforms. Whether NeoCRM's open, vendor-independent version adds value is untested; EXP-001 is the first planned test. Its weakness is the operational layer between those abstractions and a usable business motion. Generic Goal, Plan, Signal, Insight, Action, and AuditEvent objects are not by themselves a sequence, forecast, archive, experiment, success plan, or agent-value ledger.
 
 The first product proof should therefore remain narrow:
 
