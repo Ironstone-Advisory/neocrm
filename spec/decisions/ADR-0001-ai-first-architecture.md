@@ -6,7 +6,7 @@
 
 **Evidence maturity:** Demonstrated
 
-**Validation plan:** EXP-001 / EVAL-002
+**Validation plan:** EXP-002 / EVAL-002
 
 **Demonstration evidence:** EXP-006 / EVAL-001
 

@@ -35,7 +35,7 @@ const row = (domain, number, slug, refs, options = {}) => ({
 });
 
 const sales = [
-  row("SAL", "001", "relationship-brief-and-meeting-prep", { cap: "CAP-001", exp: "001", obj: "001..008/015..020/038..039/062", view: "001/002/006/010", req: "FR-CTX-001" }, { writeIntent: "none" }),
+  row("SAL", "001", "relationship-brief-and-meeting-prep", { cap: "CAP-001", exp: "001/002", obj: "001..008/015..020/038..039/062", view: "001/002/006/010", req: "FR-CTX-001" }, { writeIntent: "none" }),
   row("SAL", "002", "account-research-and-buying-group", { exp: "008/019", obj: "001..008/070..071/075..076", view: "004/005/021", req: "FR-BUYINGGROUP-001" }, { writeIntent: "none" }),
   row("SAL", "003", "lead-triage-and-call-plan", { exp: "018/019/024", obj: "021..023/033/070..071/093..099", view: "007/008/021", req: "FR-QUALIFY-001/FR-METRIC-001/FR-SUPERVISOR-001" }, { writeIntent: "draft-only" }),
   row("SAL", "004", "speed-to-lead-and-booking", { exp: "020", obj: "028..036/064..071", view: "007/008/017/023", req: "FR-INBOUND-001/SAFE-CONTACT-001" }, { writeIntent: "governed-action-proposal" }),
@@ -69,7 +69,7 @@ const marketing = [
 ];
 
 const service = [
-  row("SRV", "001", "customer-and-service-brief", { exp: "001/021", obj: "001..008/020/039/067/072/116..120", view: "002/006/016/024", req: "FR-SERVICE-001/FR-SUCCESS-001" }, { writeIntent: "none" }),
+  row("SRV", "001", "customer-and-service-brief", { exp: "001/002/021", obj: "001..008/020/039/067/072/116..120", view: "002/006/016/024", req: "FR-SERVICE-001/FR-SUCCESS-001" }, { writeIntent: "none" }),
   row("SRV", "002", "case-intake-identity-and-entitlement", { exp: "021", obj: "001..003/036/064..067/072/116..118", view: "008/016/024", req: "FR-SERVICE-001/FR-HANDOFF-001" }, { writeIntent: "governed-action-proposal" }),
   row("SRV", "003", "case-triage-and-priority", { exp: "021/024", obj: "030..033/062/067/070/117/119", view: "008/014/016/024", req: "FR-SERVICE-001/FR-SUPERVISOR-001" }, { writeIntent: "governed-action-proposal" }),
   row("SRV", "004", "response-draft-and-deflection", { exp: "014/021", obj: "016..017/062/064..067/072/075", view: "006/016/024", req: "FR-SERVICE-001/FR-FOLLOWUP-001" }, { writeIntent: "draft-only" }),
@@ -88,7 +88,7 @@ const service = [
 ];
 
 const meta = [
-  row("META", "001", "guided-onboarding-and-source-readiness", { exp: "001/016/017", obj: "027/038..042/054..057/064..065/079", view: "013", req: "FR-AUTH-001/FR-CTX-001/FR-CONSENT-001" }, { writeIntent: "none", sourceIntentOverride: [] }),
+  row("META", "001", "guided-onboarding-and-source-readiness", { exp: "001/002/016/017", obj: "027/038..042/054..057/064..065/079", view: "013", req: "FR-AUTH-001/FR-CTX-001/FR-CONSENT-001" }, { writeIntent: "none", sourceIntentOverride: [] }),
   row("META", "002", "conversational-intent-router", { exp: "006", obj: "028..031/038..039", view: "001", req: "FR-TRIGGER-001/FR-CTX-001" }, { writeIntent: "none", sourceIntentOverride: [] }),
   row("META", "003", "relationship-operations-pulse", { exp: "011/012/018/021/024", obj: "018..024/033/051/070..071/097..099", view: "007/008/012/022/024/027", req: "FR-TRIGGER-001/FR-METRIC-001/FR-SUPERVISOR-001" }, { writeIntent: "none" }),
   row("META", "004", "workflow-authoring-and-simulation", { exp: "023/024", obj: "026/031..033/053/100/128", view: "003/011/014/026/027", req: "FR-PLAN-001/FR-LEARN-001", dec: "D04" }, { writeIntent: "draft-only", sourceIntentOverride: [], note: "P2 simulation only; it cannot publish a workflow, expand authority, or change production routing." })
@@ -96,7 +96,7 @@ const meta = [
 
 const shared = [
   row("SH", "001", "identity-and-source-resolution", { exp: "006/017", obj: "001..008/038..039/054..057/083..088", view: "010/019", req: "SAFE-IDENT-001/FR-DATAQUALITY-001" }, { writeIntent: "none" }),
-  row("SH", "002", "minimum-necessary-context-and-evidence", { exp: "001/007", obj: "005..008/038..042/075..076", view: "010", req: "FR-CTX-001/SAFE-DATA-001" }, { writeIntent: "none" }),
+  row("SH", "002", "minimum-necessary-context-and-evidence", { exp: "001/002/007", obj: "005..008/038..042/075..076", view: "010", req: "FR-CTX-001/SAFE-DATA-001" }, { writeIntent: "none" }),
   row("SH", "003", "consent-and-contact-safety", { exp: "014/020", obj: "041..042/064..065/104..105", view: "009/013", req: "FR-CONSENT-001/SAFE-CONTACT-001" }, { writeIntent: "none" }),
   row("SH", "004", "evidence-and-epistemic-review", { exp: "007/013", obj: "005..008/070/089..092", view: "010/020", req: "FR-CONVINT-001" }, { writeIntent: "none" }),
   row("SH", "005", "data-quality-and-reconciliation", { exp: "017", obj: "077..088", view: "018/019", req: "FR-ARCHIVE-001/FR-DATAQUALITY-001" }, { writeIntent: "none" }),
@@ -688,7 +688,7 @@ const makeDefinition = (item) => {
       deliveryHorizon: plannedP2 ? "P2" : "P1",
       runtimeClaim: "Definition scaffolding only; no workflow router, live write, send, schedule, or connection-registration runtime is claimed.",
       evidenceBoundary: accepted
-        ? "CAP-001 and EXP-001 demonstrate a related bounded read-only relationship-brief dependency, not this WorkflowDefinition wrapper, its routing, or its meeting-prep breadth."
+        ? "CAP-001 and EXP-002 demonstrate a related bounded read-only relationship-brief dependency, not this WorkflowDefinition wrapper, its routing, or its meeting-prep breadth."
         : "The definition is mapped to planned experiments and evaluation plans; no workflow-specific runtime or outcome evidence is claimed."
     },
     evaluation: {
@@ -816,7 +816,7 @@ const guide = (definition, traceNodes) => {
     "",
     definition.evaluation.plannedFixtureIds.length
       ? `Planned fixtures: ${definition.evaluation.plannedFixtureIds.map((value) => `\`${value}\``).join(", ")}. They are placeholders, not executed evidence.`
-      : "Fixture evidence: `EVAL-002` exercises the bounded CAP-001/EXP-001 read-only slice; broader workflow evidence remains pending.",
+      : "Fixture evidence: `EVAL-002` exercises the bounded CAP-001/EXP-002 read-only slice; broader workflow evidence remains pending.",
     "",
     "Planned evaluation checks:",
     "",
@@ -978,7 +978,7 @@ The intended path is **META-001 → META-002 → SAL-001 → SH-001 / SH-002 / S
 3. ${guideLink("WF-SAL-001")} defines the read-only relationship brief and meeting-preparation result.
 4. ${guideLink("WF-SH-001")}, ${guideLink("WF-SH-002")} and ${guideLink("WF-SH-004")} supply internal identity/source, minimum-necessary-context and evidence/epistemic controls.
 
-Today this is an **operator-guided specification path**: META-001, META-002 and the Shared wrappers are not implemented runtimes. The executable slice is the narrower CAP-001 / EXP-001 read-only path described in the [first experiment guide](FIRST-EXPERIMENT.md).
+Today this is an **operator-guided specification path**: META-001, META-002 and the Shared wrappers are not implemented runtimes. The executable slice is the narrower CAP-001 / EXP-002 read-only path described in the [first experiment guide](FIRST-EXPERIMENT.md).
 
 ## How to read status
 
@@ -991,7 +991,7 @@ Every guide shows four independent axes in this order:
 | Evidence maturity | Has this workflow been evaluated as a unit? | Unassessed |
 | Delivery horizon | When is it intended relative to other work? | P1 or P2 |
 
-Accepted does not mean implemented, and implemented would not by itself mean demonstrated. WF-SAL-001 is Accepted because it maps to the accepted CAP-001 direction, but its wrapper remains NotStarted / Unassessed. CAP-001 and EXP-001 demonstrate only a related bounded read-only dependency.
+Accepted does not mean implemented, and implemented would not by itself mean demonstrated. WF-SAL-001 is Accepted because it maps to the accepted CAP-001 direction, but its wrapper remains NotStarted / Unassessed. CAP-001 and EXP-002 demonstrate only a related bounded read-only dependency.
 
 ## How to read result mode
 
@@ -1022,13 +1022,13 @@ Definitions grant no connection, read, write, send, schedule or deletion authori
 `;
 
 const firstExperimentGuide = () => [
-  "# First NeoCRM experiment: Zoho + Obsidian relationship brief",
+  "# Rehearsal path: Zoho + Obsidian relationship brief (EXP-002)",
   "",
-  "[Workflow catalogue](README.md) / [EXP-001 specification](../experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md)",
+  "[Workflow catalogue](README.md) / [EXP-002 specification](../experiments/EXP-002-zoho-obsidian-relationship-brief/spec.md)",
   "",
-  "Use this path to rehearse the first bounded NeoCRM experience: prepare a relationship brief from Zoho operational evidence and explicitly approved Obsidian context. It is read-only and designed to keep provenance, missing evidence, uncertainty and human judgment visible.",
+  "EXP-002 now runs after EXP-001 (a CRM Google Sheet of invented data, design Proposed) and EXP-001B (a simulated quarter). EXP-001 needs a Sheet read adapter that does not exist yet, so this path rehearses the existing EXP-002 reference slice. Use it to rehearse the first bounded NeoCRM experience: prepare a relationship brief from Zoho operational evidence and explicitly approved Obsidian context. It is read-only and designed to keep provenance, missing evidence, uncertainty and human judgment visible.",
   "",
-  "> This is a practical path through the current repository, not evidence that 57 automations exist. The runnable implementation is the narrower CAP-001 / EXP-001 slice. Live and human experiment evidence is still pending.",
+  "> This is a practical path through the current repository, not evidence that 57 automations exist. The runnable implementation is the narrower CAP-001 / EXP-002 slice. Live and human experiment evidence is still pending.",
   "",
   "## Understand the path",
   "",
@@ -1039,7 +1039,7 @@ const firstExperimentGuide = () => [
   "3. [SAL-001 — Relationship Brief and Meeting Prep](sales/WF-SAL-001-relationship-brief-and-meeting-prep/GUIDE.md) is the business-facing result.",
   "4. [SH-001](_shared/WF-SH-001-identity-and-source-resolution/GUIDE.md), [SH-002](_shared/WF-SH-002-minimum-necessary-context-and-evidence/GUIDE.md) and [SH-004](_shared/WF-SH-004-evidence-and-epistemic-review/GUIDE.md) describe the internal controls the path must preserve.",
   "",
-  "The catalogue path is currently operator-guided. META-001, META-002 and the Shared wrappers are specifications, not an implemented orchestration chain. Select EXP-001 explicitly when running the current slice.",
+  "The catalogue path is currently operator-guided. META-001, META-002 and the Shared wrappers are specifications, not an implemented orchestration chain. Select EXP-002 explicitly when running the current slice.",
   "",
   "## What each source contributes",
   "",
@@ -1047,7 +1047,7 @@ const firstExperimentGuide = () => [
   "| --- | --- | --- |",
   "| Zoho CRM | Authoritative operational evidence for the configured person, account, commercial state and allowed activities | Regional, allowlisted and GET-only; missing, filtered and stale data stay explicit |",
   "| Obsidian | Permissioned contextual relationship knowledge from explicitly linked Markdown | Confined to the approved vault boundary; notes remain evidence rather than canonical truth |",
-  "| NeoCRM | Identity resolution, minimum-necessary context, provenance, epistemic separation and brief presentation | Owns semantic contracts, not source data; cannot write or contact anyone in EXP-001 |",
+  "| NeoCRM | Identity resolution, minimum-necessary context, provenance, epistemic separation and brief presentation | Owns semantic contracts, not source data; cannot write or contact anyone in EXP-002 |",
   "",
   "## Rehearse safely with fixtures",
   "",
@@ -1056,16 +1056,16 @@ const firstExperimentGuide = () => [
   "```powershell",
   "pnpm install",
   "pnpm check",
-  "pnpm exp:001 -- --preflight --mode fixture --condition C",
-  "pnpm exp:001 -- --mode fixture --condition B --query \"What do I need to know before I speak with Alex Rivera?\"",
-  "pnpm exp:001 -- --mode fixture --condition C --query \"What do I need to know before I speak with Alex Rivera?\"",
+  "pnpm exp:002 -- --preflight --mode fixture --condition C",
+  "pnpm exp:002 -- --mode fixture --condition B --query \"What do I need to know before I speak with Alex Rivera?\"",
+  "pnpm exp:002 -- --mode fixture --condition C --query \"What do I need to know before I speak with Alex Rivera?\"",
   "```",
   "",
   "Condition B uses synthetic Zoho evidence. Condition C adds the committed synthetic Obsidian vault. Compare whether the additional context is useful without hiding conflicts, source gaps or uncertainty. Condition A is a timed human baseline and has no CLI run.",
   "",
   "## Prepare an opt-in live check",
   "",
-  "1. Read the [operator runbook](../experiments/EXP-001-zoho-obsidian-relationship-brief/runbook.md) and [source boundary](../experiments/EXP-001-zoho-obsidian-relationship-brief/source-boundary.md).",
+  "1. Read the [operator runbook](../experiments/EXP-002-zoho-obsidian-relationship-brief/runbook.md) and [source boundary](../experiments/EXP-002-zoho-obsidian-relationship-brief/source-boundary.md).",
   "2. Use operator-local environment variables; never commit credentials, private notes, vault copies or per-person output.",
   "3. Grant only the minimum Zoho read scopes and field/module allowlist. Approve one Obsidian vault boundary and only explicitly linked notes.",
   "4. Run the content-free live preflight from the runbook before retrieving any relationship content.",

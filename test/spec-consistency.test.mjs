@@ -67,7 +67,7 @@ test("keeps complete canonical registries unique and contiguous", async () => {
   assert.deepEqual(idsOfKind("canonical-object"), expected("OBJ", 129, 3));
   assert.deepEqual(idsOfKind("canonical-test"), expected("CTS", 25, 2));
   assert.deepEqual(idsOfKind("decision"), expected("ADR", 19, 4));
-  assert.deepEqual(idsOfKind("experiment"), expected("EXP", 25, 3));
+  assert.deepEqual(idsOfKind("experiment"), [...expected("EXP", 25, 3), "EXP-001B"].sort());
 });
 
 test("keeps CAP conformance, fixture preflight, and product-experiment evaluation scopes separate", async () => {
@@ -79,11 +79,11 @@ test("keeps CAP conformance, fixture preflight, and product-experiment evaluatio
   );
   assert.deepEqual(
     evaluatedBy.filter((link) => link.to === "EVAL-002").map((link) => link.from),
-    ["EXP-001"]
+    ["EXP-002"]
   );
   assert.deepEqual(
     evaluatedBy.filter((link) => link.to === "EVAL-003").map((link) => link.from).sort(),
-    ["EXP-002", "EXP-003", "EXP-004", "EXP-005", "EXP-007", "EXP-008", "EXP-009", "EXP-010", "EXP-011", "EXP-012"]
+    ["EXP-001", "EXP-001B", "EXP-003", "EXP-004", "EXP-005", "EXP-007", "EXP-008", "EXP-009", "EXP-010", "EXP-011", "EXP-012"]
   );
   assert.deepEqual(
     evaluatedBy.filter((link) => link.to === "EVAL-004").map((link) => link.from).sort(),

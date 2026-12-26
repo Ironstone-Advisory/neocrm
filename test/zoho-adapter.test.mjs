@@ -62,7 +62,7 @@ test("Zoho identity search is minimal and contextual reads remain GET-only", asy
   assert.equal(provenance.transformation, "zoho.Deals.Stage.v1");
   assert.ok(!result.roles.some((role) => role.roleType === "customer"));
   assert.ok(result.roles.some((role) => role.roleType === "prospect"));
-  assert.equal(data.fixtureId, "FIX-EXP-001-ZOHO-OBSIDIAN-v1");
+  assert.equal(data.fixtureId, "FIX-EXP-002-ZOHO-OBSIDIAN-v1");
 });
 
 test("Zoho identity resolution refuses broad blank searches and disabled Lead references", async () => {

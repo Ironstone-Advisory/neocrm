@@ -2,7 +2,7 @@
 
 **Status:** Publication-ready editorial draft with remote evidence locked; venue details, figure exports and live/human results are pending.
 
-This directory contains a venue-neutral article package about the NeoCRM architecture and its first experiment. It must travel with its evidence boundary: the current verified results are local, synthetic and structural. EXP-001 remains Planned until permissioned live A/B/C cases and the human evaluation are recorded.
+This directory contains a venue-neutral article package about the NeoCRM architecture and its first experiment. It must travel with its evidence boundary: the current verified results are local, synthetic and structural. EXP-002 remains Planned until permissioned live A/B/C cases and the human evaluation are recorded.
 
 ## Contents
 
@@ -38,13 +38,13 @@ Search for `{{` before publication. No placeholder should remain in published co
 - A specification is evidence of an intended design, not a current product capability.
 - A passing synthetic fixture is evidence of bounded implementation behaviour, not live-system value.
 - EVAL-001's automated usefulness proxy is not human usefulness.
-- A live smoke test is not an EXP-001 result.
+- A live smoke test is not an EXP-002 result.
 - A single-user exploratory pilot cannot establish general market, revenue or customer outcomes.
 - Negative and inconclusive results must remain visible.
 
-Do **not** claim that NeoCRM works with live Zoho or a private Obsidian vault, saves preparation time, improves decisions, unifies production sales/service/marketing, or changes business outcomes until the corresponding EXP-001 evidence has been collected and linked.
+Do **not** claim that NeoCRM works with live Zoho or a private Obsidian vault, saves preparation time, improves decisions, unifies production sales/service/marketing, or changes business outcomes until the corresponding EXP-002 evidence has been collected and linked.
 
-## Updating the article after EXP-001
+## Updating the article after EXP-002
 
 When the permissioned pilot is complete:
 

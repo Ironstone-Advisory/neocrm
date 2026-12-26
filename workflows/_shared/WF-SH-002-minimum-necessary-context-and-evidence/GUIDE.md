@@ -81,7 +81,7 @@ Planned evaluation checks:
 - Stops action execution without the required policy decision, authority, verification and receipt path.
 - Returns a readable result that exposes evidence, counterevidence, unknowns, uncertainty, degradation and the next human decision.
 
-Traceability: `FR-CTX-001`, `SAFE-DATA-001`, `EXP-001`, `EXP-007`.
+Traceability: `FR-CTX-001`, `SAFE-DATA-001`, `EXP-001`, `EXP-002`, `EXP-007`.
 
 ## Related artifacts
 
@@ -90,6 +90,7 @@ Traceability: `FR-CTX-001`, `SAFE-DATA-001`, `EXP-001`, `EXP-007`.
 - [Adapter capability catalogue](../../../adapters/_catalog/README.md)
 - [FR-CTX-001](../../../spec/requirements/functional.md)
 - [SAFE-DATA-001](../../../spec/requirements/safety.md)
-- [EXP-001](../../../experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md)
+- [EXP-001](../../../experiments/EXP-001-sheet-crm-relationship-brief/spec.md)
+- [EXP-002](../../../experiments/EXP-002-zoho-obsidian-relationship-brief/spec.md)
 - [EXP-007](../../../experiments/EXP-007-epistemics-and-provenance/spec.md)
 

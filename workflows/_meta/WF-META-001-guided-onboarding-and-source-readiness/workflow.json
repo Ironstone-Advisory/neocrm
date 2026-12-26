@@ -570,6 +570,7 @@
     "decisionRegisterIds": [],
     "experimentIds": [
       "EXP-001",
+      "EXP-002",
       "EXP-016",
       "EXP-017"
     ],

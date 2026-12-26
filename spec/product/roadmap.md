@@ -4,7 +4,7 @@
 
 ## Phase 0 — restore the product contract
 
-Freeze the origin-first seven-layer architecture, canonical semantics, agency/control objects, 25-item CTS, EXP-001 through EXP-025 registry, forty-eight-decision register, status/evidence vocabulary, and honest CAP-001 boundary.
+Freeze the origin-first seven-layer architecture, canonical semantics, agency/control objects, 25-item CTS, EXP-001 through EXP-025 registry (with EXP-001B), forty-eight-decision register, status/evidence vocabulary, and honest CAP-001 boundary.
 
 **Exit:** specification and links validate; no artifact calls CAP-001 the complete NeoCRM or RIL.
 
@@ -20,9 +20,9 @@ Implement explicit Zoho and Obsidian read ports, configuration preflight, allowl
 
 **Exit:** all hard-stop controls pass; live behavior is evidenced without committing customer data.
 
-## Phase 3 — run EXP-001
+## Phase 3 — run EXP-001, EXP-001B, then EXP-002
 
-Compare A: Zoho record workflow; B: NeoCRM with Zoho; C: NeoCRM with Zoho plus permissioned Obsidian. Use the same cases, preregistered measures, 1-5 rubric, post-conversation Outcomes, and honest negative/inconclusive reporting.
+EXP-001 (design Proposed) compares A: preparing by hand from a CRM Google Sheet of invented data; B: NeoCRM's brief over the Sheet; D: a general AI assistant over the Sheet. EXP-001B runs the same Sheet design across a simulated quarter. EXP-002 then compares A: Zoho record workflow; B: NeoCRM with Zoho; C: NeoCRM with Zoho plus permissioned Obsidian. Use the same cases, preregistered measures, 1-5 rubric, post-conversation Outcomes, and honest negative/inconclusive reporting.
 
 **Exit:** evidence record completed; human usefulness no longer pending.
 
@@ -50,4 +50,4 @@ Run EXP-024 at Level 2 recommendation/escalation before any reversible Level 3 a
 
 ## Publication gates
 
-An architecture/method article may describe the origin, reconciled design, safety boundaries, and falsifiable EXP-001 protocol. Results or performance claims require the corresponding committed evidence and limitations.
+An architecture/method article may describe the origin, reconciled design, safety boundaries, and falsifiable EXP-002 protocol. Results or performance claims require the corresponding committed evidence and limitations.

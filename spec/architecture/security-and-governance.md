@@ -26,4 +26,4 @@ Every material retrieval, handoff, memory admission, recommendation, approval, a
 
 ## Autonomy posture
 
-v0.1 supports Level 0 record/report, Level 1 summarize/recommend, and Level 2 draft/plan. Level 3 bounded reversible execution is experiment-only under ADR-0016. Levels 4-5 are deferred. CAP-001 and EXP-001 allow reads and recommendations only; every external write is disabled in the current slice.
+v0.1 supports Level 0 record/report, Level 1 summarize/recommend, and Level 2 draft/plan. Level 3 bounded reversible execution is experiment-only under ADR-0016. Levels 4-5 are deferred. CAP-001 and EXP-002 allow reads and recommendations only; every external write is disabled in the current slice.

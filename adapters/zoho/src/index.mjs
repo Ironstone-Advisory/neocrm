@@ -129,7 +129,7 @@ function normalizeConfig(input = {}) {
     throw new TypeError("Zoho modules must come from the supported explicit allowlist.");
   }
   if (!modules.includes("Contacts")) {
-    throw new TypeError("Contacts must be enabled for EXP-001 identity resolution.");
+    throw new TypeError("Contacts must be enabled for EXP-002 identity resolution.");
   }
   const fields = Object.fromEntries(
     modules.map((module) => {

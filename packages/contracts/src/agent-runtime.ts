@@ -1,11 +1,11 @@
 /*
  * IMP-005 - Status: Implemented
  * GENERATED from spec/contracts/agent-runtime.schema.json.
- * Normative for bounded EXP-001 agent-runtime exchanges only. Run pnpm generate:contracts; do not hand edit.
+ * Normative for bounded EXP-002 agent-runtime exchanges only. Run pnpm generate:contracts; do not hand edit.
  */
 
 /**
- * Executable contracts for the EXP-001 single-agent reference path. They do not claim to implement the complete NeoCRM agency model.
+ * Executable contracts for the EXP-002 single-agent reference path. They do not claim to implement the complete NeoCRM agency model.
  */
 export type NeoCRMBoundedAgentRuntimeContracts =
   | AgentDefinition

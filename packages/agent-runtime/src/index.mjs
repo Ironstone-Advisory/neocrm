@@ -1,4 +1,4 @@
-// IMP-006 - Status: Implemented. Bounded, read-only EXP-001 agent-run reference path.
+// IMP-006 - Status: Implemented. Bounded, read-only EXP-002 agent-run reference path.
 import { assertContract } from "../../contracts/src/runtime.mjs";
 import { opaqueId } from "../../relationship-intelligence/src/ids.mjs";
 import { CAP001_RELATIONSHIP_BRIEF_DOMAINS } from "../../relationship-intelligence/src/planner.mjs";
@@ -174,7 +174,7 @@ export async function runRelationshipBriefAgent({
     fromAgentId: RELATIONSHIP_BRIEF_AGENT.agentId,
     toAgentId: RELATIONSHIP_BRIEF_AGENT.agentId,
     status: "not_required",
-    reason: "Single-agent EXP-001 reference run."
+    reason: "Single-agent EXP-002 reference run."
   });
 
   if (decision.decision === "deny") {

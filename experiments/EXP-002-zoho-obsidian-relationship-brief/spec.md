@@ -1,8 +1,10 @@
-# EXP-001: Zoho + Obsidian relationship brief
+# EXP-002: Zoho + Obsidian relationship brief
 
 **Status:** Planned
 
-**Authority boundary:** EXP-001 is read-only. Later experimental WriteGrants do not broaden it.
+**Numbering:** renumbered from EXP-001 on 2026-12-26 (Proposed with the EXP-001 redesign). It runs after [EXP-001](../EXP-001-sheet-crm-relationship-brief/spec.md) and [EXP-001B](../EXP-001B-quarter-simulation/spec.md). When its preregistration is completed, it should add the general-assistant condition used in EXP-001 (Condition D) before any live run.
+
+**Authority boundary:** EXP-002 is read-only. Later experimental WriteGrants do not broaden it.
 
 ## Question
 
@@ -28,6 +30,6 @@ After the conversation, capture structured user feedback, intended/observed Outc
 
 ## Claim boundary
 
-EXP-001 may test context assembly, one bounded Agent role, human-Agent usefulness, administrative effort, provenance/epistemic discipline, and a small recommendation/outcome-feedback loop. It cannot establish a production agent workforce, autonomous selling/service, full sales-service-marketing unification, production security, revenue impact, or general superiority to established CRM.
+EXP-002 may test context assembly, one bounded Agent role, human-Agent usefulness, administrative effort, provenance/epistemic discipline, and a small recommendation/outcome-feedback loop. It cannot establish a production agent workforce, autonomous selling/service, full sales-service-marketing unification, production security, revenue impact, or general superiority to established CRM.
 
 The committed fixture implementation is a technical preflight only. It does not advance this experiment beyond Planned. See the [operator runbook](runbook.md) and [fixture evidence record](fixture-results.md), as well as the [protocol](protocol.md), [source boundary](source-boundary.md), [human evaluation](human-evaluation.md), and [preregistration](preregistration.md).

@@ -722,7 +722,8 @@
     ],
     "decisionRegisterIds": [],
     "experimentIds": [
-      "EXP-001"
+      "EXP-001",
+      "EXP-002"
     ],
     "evaluationIds": []
   },
@@ -732,7 +733,7 @@
     "evidenceMaturity": "Unassessed",
     "deliveryHorizon": "P1",
     "runtimeClaim": "Definition scaffolding only; no workflow router, live write, send, schedule, or connection-registration runtime is claimed.",
-    "evidenceBoundary": "CAP-001 and EXP-001 demonstrate a related bounded read-only relationship-brief dependency, not this WorkflowDefinition wrapper, its routing, or its meeting-prep breadth."
+    "evidenceBoundary": "CAP-001 and EXP-002 demonstrate a related bounded read-only relationship-brief dependency, not this WorkflowDefinition wrapper, its routing, or its meeting-prep breadth."
   },
   "evaluation": {
     "status": "NotStarted",

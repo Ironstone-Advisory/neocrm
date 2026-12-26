@@ -18,8 +18,8 @@ The bounded requirements are defined in [`requirements.md`](requirements.md); ru
 
 ## Decisions and evidence
 
-ADR-0001, ADR-0002, ADR-0003, ADR-0005, ADR-0006, ADR-0010, and ADR-0014 constrain the slice. EVAL-001 scores deterministic CAP-001 conformance. The reference demo is a preflight for canonical EXP-001; it does not validate EXP-001's live/human hypothesis.
+ADR-0001, ADR-0002, ADR-0003, ADR-0005, ADR-0006, ADR-0010, and ADR-0014 constrain the slice. EVAL-001 scores deterministic CAP-001 conformance. The reference demo is a preflight for canonical EXP-002; it does not validate EXP-002's live/human hypothesis.
 
 ## Acceptance
 
-Automated acceptance is defined in [`acceptance.md`](acceptance.md). Human usefulness uses the same 1-5 rubric as EXP-001 and remains a separate evidence gate.
+Automated acceptance is defined in [`acceptance.md`](acceptance.md). Human usefulness uses the same 1-5 rubric as EXP-002 and remains a separate evidence gate.

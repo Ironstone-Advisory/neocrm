@@ -19,7 +19,7 @@ Use this checklist for any venue. A checked item means the published artifact—
 - [ ] Every quantitative or current-capability statement appears in `evidence-ledger.md`.
 - [ ] Concept, Specification, Synthetic Fixture, Automated Evaluation, Live Pilot, Human Evaluation and Business Outcome evidence remain visibly distinct.
 - [ ] The article says that the current evidence is synthetic and structural.
-- [ ] CAP-001 is described as a bounded capability and EXP-001 as a planned product experiment.
+- [ ] CAP-001 is described as a bounded capability and EXP-002 as a planned product experiment.
 - [ ] The automated usefulness proxy is not described as human usefulness.
 - [ ] Fixture Conditions B/C are not described as a live Zoho/Obsidian result.
 - [ ] There is no claim of preparation-time reduction, administrative savings, customer improvement, revenue impact, production security, compliance or product-market fit without matching evidence.
@@ -27,7 +27,7 @@ Use this checklist for any venue. A checked item means the published artifact—
 - [ ] Limitations and generalizability are stated next to the relevant result, not hidden in a footnote.
 - [ ] The original essay's administrative percentage, market-size, inevitability, lower-customization and incumbent-disruption claims remain omitted unless direct current sources and methodology are added.
 
-## EXP-001 live and human-result status
+## EXP-002 live and human-result status
 
 - [ ] Record the publication-time status as one of: not started, running, completed/inconclusive, completed/failed or completed/supported.
 - [ ] If the live pilot has not run, retain the explicit statement that live and human evidence is pending.

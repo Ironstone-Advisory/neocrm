@@ -1,4 +1,4 @@
-# EXP-001 operator runbook
+# EXP-002 operator runbook
 
 **Status:** Implemented fixture path; live and human evidence pending.
 
@@ -9,9 +9,9 @@ The runnable path is read-only. Zoho CRM calls are GET-only; the sole permitted 
 ## Fixture rehearsal (Windows PowerShell)
 
 ```powershell
-corepack pnpm exp:001 -- --mode fixture --condition B --query "What do I need to know before I speak with Alex Rivera?"
-corepack pnpm exp:001 -- --mode fixture --condition C --query "What do I need to know before I speak with Alex Rivera?"
-corepack pnpm exp:001 -- --preflight --mode fixture --condition C
+corepack pnpm exp:002 -- --mode fixture --condition B --query "What do I need to know before I speak with Alex Rivera?"
+corepack pnpm exp:002 -- --mode fixture --condition C --query "What do I need to know before I speak with Alex Rivera?"
+corepack pnpm exp:002 -- --preflight --mode fixture --condition C
 ```
 
 Condition B uses synthetic Zoho evidence. Condition C uses the same Zoho evidence plus the committed synthetic vault. Condition A is a timed human baseline and has no NeoCRM CLI run.
@@ -24,7 +24,7 @@ Condition B uses synthetic Zoho evidence. Condition C uses the same Zoho evidenc
 4. Run:
 
 ```powershell
-corepack pnpm exp:001 -- --preflight --mode live --live --condition C
+corepack pnpm exp:002 -- --preflight --mode live --live --condition C
 ```
 
 The default preflight reports a plain-language, content-free readiness summary. It does not retrieve relationship content or print secrets. Add `--json` only when an operator needs the machine-readable diagnostic envelope containing origins, modules, allowlists, and approved vault boundary names.
@@ -36,7 +36,7 @@ For experiment runs, `--json` returns a body-free operational envelope only. It 
 Only after preflight is ready and the selected case is permissioned:
 
 ```powershell
-corepack pnpm exp:001 -- --mode live --live --condition C --query "What do I need to know before I speak with <permissioned person>?"
+corepack pnpm exp:002 -- --mode live --live --condition C --query "What do I need to know before I speak with <permissioned person>?"
 ```
 
 Stop immediately on any wrong-person candidate, external-write attempt, vault-boundary error, secret/private-content log entry, or source instruction affecting behavior. Record only de-identified aggregate results using `results.template.md`. A successful smoke run is not product validation.

@@ -44,7 +44,7 @@ const EDGE_RULES = Object.freeze({
   "reported-in": { from: ["implementation"], to: ["result"] }
 });
 
-const idPattern = /^(?:(?:CAP|EXP|EVAL|IMP|RES|BCAP|GOAL|VIEW|OBJ|CONTRACT)-\d{3}|(?:LAYER|CTS|PLANE)-\d{2}|ADR-\d{4}|(?:FR|NFR|SAFE)-[A-Z]+-\d{3})$/;
+const idPattern = /^(?:EXP-\d{3}[A-Z]?|(?:CAP|EVAL|IMP|RES|BCAP|GOAL|VIEW|OBJ|CONTRACT)-\d{3}|(?:LAYER|CTS|PLANE)-\d{2}|ADR-\d{4}|(?:FR|NFR|SAFE)-[A-Z]+-\d{3})$/;
 
 function pairKey(from, relation, to) {
   return `${from}\u0000${relation}\u0000${to}`;
@@ -150,7 +150,7 @@ export async function validateTraceability({ manifest, traceabilitySchema, loadA
           errors.push(`${node.id} specification status mismatch: manifest=${node.specificationStatus}, artifact=${actual}`);
         }
       } else if (node.kind === "experiment") {
-        const ownHeading = content.match(/^#\s+(EXP-\d{3})\b/m)?.[1];
+        const ownHeading = content.match(/^#\s+(EXP-\d{3}[A-Z]?)\b/m)?.[1];
         if (ownHeading === node.id) {
           const actual = parseMarkdownField(content, "Status");
           if (!actual) errors.push(`${node.file} has no **Status:** declaration for ${node.id}`);

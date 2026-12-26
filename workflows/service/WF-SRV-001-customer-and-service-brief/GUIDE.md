@@ -75,7 +75,7 @@ Planned evaluation checks:
 - Stops action execution without the required policy decision, authority, verification and receipt path.
 - Returns a readable result that exposes evidence, counterevidence, unknowns, uncertainty, degradation and the next human decision.
 
-Traceability: `FR-SERVICE-001`, `FR-SUCCESS-001`, `EXP-001`, `EXP-021`.
+Traceability: `FR-SERVICE-001`, `FR-SUCCESS-001`, `EXP-001`, `EXP-002`, `EXP-021`.
 
 ## Related artifacts
 
@@ -84,6 +84,7 @@ Traceability: `FR-SERVICE-001`, `FR-SUCCESS-001`, `EXP-001`, `EXP-021`.
 - [Adapter capability catalogue](../../../adapters/_catalog/README.md)
 - [FR-SERVICE-001](../../../spec/requirements/functional.md)
 - [FR-SUCCESS-001](../../../spec/requirements/approved-portfolio.md)
-- [EXP-001](../../../experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md)
+- [EXP-001](../../../experiments/EXP-001-sheet-crm-relationship-brief/spec.md)
+- [EXP-002](../../../experiments/EXP-002-zoho-obsidian-relationship-brief/spec.md)
 - [EXP-021](../../../experiments/EXP-021-customer-success-and-service-guard/spec.md)
 

@@ -17,4 +17,4 @@ The synthetic CAP-001 implementation demonstrates deterministic identity gating,
 
 ## Evidence boundary
 
-Human evaluation is pending. No permissioned live Zoho/Obsidian behavior, production identity, truly goal-specific source minimization, general Agent runtime, or business Outcome is established. The earlier “unified brief” staging experiment is archived and treated as CAP-001 preflight, not canonical EXP-001 evidence.
+Human evaluation is pending. No permissioned live Zoho/Obsidian behavior, production identity, truly goal-specific source minimization, general Agent runtime, or business Outcome is established. The earlier “unified brief” staging experiment is archived and treated as CAP-001 preflight, not canonical EXP-002 evidence.

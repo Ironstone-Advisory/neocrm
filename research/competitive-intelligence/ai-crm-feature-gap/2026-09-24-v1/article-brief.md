@@ -157,7 +157,7 @@ Before publishing as a product-result article rather than an architecture essay:
 
 - commit the dated research package and retain source links;
 - disclose the research method, cutoff, vendor-source bias, and pricing limitations;
-- run and record EXP-001 with permissioned or synthetic cases as declared;
+- run and record EXP-002 with permissioned or synthetic cases as declared;
 - publish negative, partial, and inconclusive outcomes;
 - distinguish fixture conformance from live human usefulness;
 - remove or source every market-size, productivity, ROI, accuracy, and inevitability claim;

@@ -56,7 +56,7 @@ Mode: **read-only**. Reads are principal-bound, purpose-bound and minimum necess
 
 ## Evidence and status
 
-CAP-001 and EXP-001 demonstrate a related bounded read-only relationship-brief dependency, not this WorkflowDefinition wrapper, its routing, or its meeting-prep breadth.
+CAP-001 and EXP-002 demonstrate a related bounded read-only relationship-brief dependency, not this WorkflowDefinition wrapper, its routing, or its meeting-prep breadth.
 
 Evaluation: **NotStarted**. A wrapper-level fixture must prove routing into CAP-001 and the complete meeting-prep contract before this workflow can claim implementation or demonstrated evidence.
 
@@ -75,7 +75,7 @@ Planned evaluation checks:
 - Stops action execution without the required policy decision, authority, verification and receipt path.
 - Returns a readable result that exposes evidence, counterevidence, unknowns, uncertainty, degradation and the next human decision.
 
-Traceability: `CAP-001`, `FR-CTX-001`, `EXP-001`.
+Traceability: `CAP-001`, `FR-CTX-001`, `EXP-001`, `EXP-002`.
 
 ## Related artifacts
 
@@ -84,5 +84,6 @@ Traceability: `CAP-001`, `FR-CTX-001`, `EXP-001`.
 - [Adapter capability catalogue](../../../adapters/_catalog/README.md)
 - [CAP-001](../../../spec/capabilities/CAP-001-relationship-brief/spec.md)
 - [FR-CTX-001](../../../spec/requirements/functional.md)
-- [EXP-001](../../../experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md)
+- [EXP-001](../../../experiments/EXP-001-sheet-crm-relationship-brief/spec.md)
+- [EXP-002](../../../experiments/EXP-002-zoho-obsidian-relationship-brief/spec.md)
 

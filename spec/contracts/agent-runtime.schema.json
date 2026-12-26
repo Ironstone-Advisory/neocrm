@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://neocrm.example/spec/contracts/agent-runtime.schema.json",
   "title": "NeoCRM bounded agent-runtime contracts",
-  "description": "Executable contracts for the EXP-001 single-agent reference path. They do not claim to implement the complete NeoCRM agency model.",
+  "description": "Executable contracts for the EXP-002 single-agent reference path. They do not claim to implement the complete NeoCRM agency model.",
   "oneOf": [
     { "$ref": "#/$defs/AgentDefinition" },
     { "$ref": "#/$defs/AuthorityGrant" },
