@@ -10,6 +10,6 @@ neocrm_deals:
 neocrm_epistemic: observation
 occurred_at: 2026-09-21T15:00:00.000Z
 classification: synthetic-confidential
-tags: [neocrm, exp-001]
+tags: [neocrm, exp-002]
 ---
 Alex wants a concrete first step and is concerned that the operations team is already carrying too much change.

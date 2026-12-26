@@ -98,9 +98,9 @@ The labels below record the recommendation state when this dated research was pr
 
 ## Approved experiment-sequence disposition
 
-The current repository boundary remains unchanged: CAP-001 is a synthetic, deterministic, read-only context probe, and EXP-001 is a planned human A/B/C relationship-brief experiment. Both keep external writes and durable memory disabled.
+The current repository boundary remains unchanged: CAP-001 is a synthetic, deterministic, read-only context probe, and EXP-002 is a planned human A/B/C relationship-brief experiment. Both keep external writes and durable memory disabled.
 
-The approved scope of the first permissioned Zoho-plus-Obsidian EXP-001 run remains:
+The approved scope of the first permissioned Zoho-plus-Obsidian EXP-002 run remains:
 
 - the evidence-bound relationship brief and a "what changed" explanation;
 - reviewable Facts, Observations, Interpretations, Hypotheses, Unknowns, Conflicts, Commitments, and source gaps;
@@ -116,4 +116,4 @@ The approved later experiment specifications may test the following, but they re
 - a generated Obsidian brief or decision record with an explicit write preview, correction/deletion behavior, and source links; and
 - persistent run, cost, acceptance, rejection, correction, and observed-outcome history.
 
-Sequences, automated marketing sends, autonomous qualification, forecast, advertising, CPQ, billing, and production Level-3 execution remain outside EXP-001. They may proceed only through their separately specified experiment, authority, implementation, and evidence gates.
+Sequences, automated marketing sends, autonomous qualification, forecast, advertising, CPQ, billing, and production Level-3 execution remain outside EXP-002. They may proceed only through their separately specified experiment, authority, implementation, and evidence gates.

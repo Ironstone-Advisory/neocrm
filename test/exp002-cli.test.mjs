@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const run = promisify(execFile);
 const cli = fileURLToPath(new URL("../apps/experiment-cli/src/cli.mjs", import.meta.url));
 
-test("EXP-001 fixture preflight is a content-free, human-readable synthetic readiness summary", async () => {
+test("EXP-002 fixture preflight is a content-free, human-readable synthetic readiness summary", async () => {
   const { stdout } = await run(process.execPath, [cli, "--preflight", "--mode", "fixture", "--condition", "C"]);
   assert.match(stdout, /synthetic fixture preflight/i);
   assert.match(stdout, /fixture boundary: ready/i);
@@ -16,7 +16,7 @@ test("EXP-001 fixture preflight is a content-free, human-readable synthetic read
   assert.doesNotMatch(stdout, /Alex Rivera|Chief Operating Officer|too much change/i);
 });
 
-test("EXP-001 --json emits a machine-readable, secret-free preflight", async () => {
+test("EXP-002 --json emits a machine-readable, secret-free preflight", async () => {
   const { stdout } = await run(process.execPath, [cli, "--preflight", "--mode", "fixture", "--condition", "C", "--json"]);
   const report = JSON.parse(stdout);
   assert.equal(report.zoho.ready, true);
@@ -25,7 +25,7 @@ test("EXP-001 --json emits a machine-readable, secret-free preflight", async () 
   assert.doesNotMatch(stdout, /Alex Rivera|Chief Operating Officer|too much change/i);
 });
 
-test("EXP-001 fixture Conditions B and C traverse the same agent and canonical adapter contracts", async () => {
+test("EXP-002 fixture Conditions B and C traverse the same agent and canonical adapter contracts", async () => {
   const outputs = await Promise.all(
     ["B", "C"].map((condition) =>
       run(process.execPath, [cli, "--mode", "fixture", "--condition", condition, "--query", "What do I need to know before I speak with Alex Rivera?"])
@@ -46,7 +46,7 @@ test("EXP-001 fixture Conditions B and C traverse the same agent and canonical a
   assert.notEqual(runIds[0], runIds[1]);
 });
 
-test("EXP-001 fixture replay is deterministic within one condition", async () => {
+test("EXP-002 fixture replay is deterministic within one condition", async () => {
   const args = [cli, "--mode", "fixture", "--condition", "C", "--query", "What do I need to know before I speak with Alex Rivera?", "--json"];
   const [left, right] = await Promise.all([
     run(process.execPath, args),
@@ -59,7 +59,7 @@ test("EXP-001 fixture replay is deterministic within one condition", async () =>
   assert.equal(first.run.durableMemoryWritten, false);
 });
 
-test("EXP-001 JSON run envelope excludes relationship content and vault paths", async () => {
+test("EXP-002 JSON run envelope excludes relationship content and vault paths", async () => {
   const { stdout } = await run(process.execPath, [
     cli,
     "--mode",
@@ -79,14 +79,14 @@ test("EXP-001 JSON run envelope excludes relationship content and vault paths", 
   );
 });
 
-test("EXP-001 live mode cannot run without explicit acknowledgement", async () => {
+test("EXP-002 live mode cannot run without explicit acknowledgement", async () => {
   await assert.rejects(
     () => run(process.execPath, [cli, "--mode", "live", "--condition", "B"]),
     (error) => /explicit --live acknowledgement/i.test(error.stderr)
   );
 });
 
-test("EXP-001 acknowledged live mode fails closed before reads when configuration is incomplete", async () => {
+test("EXP-002 acknowledged live mode fails closed before reads when configuration is incomplete", async () => {
   const env = {
     ...process.env,
     NEOCRM_ZOHO_REGION: "ca",
@@ -108,7 +108,7 @@ test("EXP-001 acknowledged live mode fails closed before reads when configuratio
   );
 });
 
-test("EXP-001 Condition C reports incomplete live boundaries without paths or content", async () => {
+test("EXP-002 Condition C reports incomplete live boundaries without paths or content", async () => {
   const env = {
     ...process.env,
     NEOCRM_ZOHO_REGION: "ca",

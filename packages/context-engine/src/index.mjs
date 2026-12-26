@@ -14,7 +14,7 @@ export function createRelationshipContextBoundary({
   return Object.freeze({
     async resolve({ trigger, goal, traceId }) {
       if (goal.intent !== "relationship_brief") {
-        throw new Error("The EXP-001 context boundary only supports relationship_brief.");
+        throw new Error("The EXP-002 context boundary only supports relationship_brief.");
       }
       return buildRelationshipBrief({
         query: trigger.query,

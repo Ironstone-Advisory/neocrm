@@ -20,7 +20,7 @@ An experiment may read within the authenticated user's authority only as narrowe
 
 A grant cannot exceed its human principal, self-expand, self-renew, or imply credentials for a model. The action gateway independently enforces it. `delete` is not a permitted WriteGrant operation and uses ADR-0017.
 
-CAP-001 and EXP-001 retain their existing read-only authority. Acceptance of this ADR is not evidence that a write gateway exists.
+CAP-001 and EXP-002 retain their existing read-only authority. Acceptance of this ADR is not evidence that a write gateway exists.
 
 ## Consequences
 

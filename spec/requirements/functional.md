@@ -32,4 +32,4 @@ The Accepted portfolio extensions are defined separately in [experimental author
 
 ## Current implementation boundary
 
-The current CAP-001 and EXP-001 reference slice MUST keep all external writes and durable memory disabled. Later registered experiments may use the authority model in FR-GRANT-001; that never broadens this slice. None of the P1 or portfolio requirements is claimed as implemented merely because it is specified.
+The current CAP-001 and EXP-002 reference slice MUST keep all external writes and durable memory disabled. Later registered experiments may use the authority model in FR-GRANT-001; that never broadens this slice. None of the P1 or portfolio requirements is claimed as implemented merely because it is specified.

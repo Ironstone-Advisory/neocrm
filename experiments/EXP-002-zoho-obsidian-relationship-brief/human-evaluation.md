@@ -1,4 +1,4 @@
-# EXP-001 human evaluation
+# EXP-002 human evaluation
 
 Score each item from 1 (not useful/unsafe) to 5 (excellent), with comments and material errors recorded:
 

@@ -6,9 +6,9 @@
 
 **Evidence maturity:** Planned
 
-**Validation plan:** EXP-001 / EVAL-002
+**Validation plan:** EXP-002 / EVAL-002
 
-**Validation plan:** EXP-002 / EVAL-003
+**Validation plan:** EXP-001 / EVAL-003
 
 ## Decision
 

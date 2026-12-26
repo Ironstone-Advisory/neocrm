@@ -1,4 +1,4 @@
-// IMP-010 - Status: Implemented. Fixture-first EXP-001 runner and live preflight.
+// IMP-010 - Status: Implemented. Fixture-first EXP-002 runner and live preflight.
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import {
@@ -48,7 +48,7 @@ function conditionLabel(condition) {
 function readinessSummary({ mode, condition, preflight }) {
   const synthetic = mode === "fixture";
   const lines = [
-    `EXP-001 ${synthetic ? "synthetic fixture" : "live"} preflight — Condition ${condition}`,
+    `EXP-002 ${synthetic ? "synthetic fixture" : "live"} preflight — Condition ${condition}`,
     `Configuration: ${conditionLabel(condition)}`,
     `- Zoho ${synthetic ? "fixture boundary" : "CRM read boundary"}: ${preflight.zoho?.ready ? "ready" : "not ready"}`
   ];
@@ -70,7 +70,7 @@ function runSummary({ input, run }) {
     ({ status }) => status === "queried"
   ).length ?? 0;
   return [
-    "EXP-001 run summary",
+    "EXP-002 run summary",
     `- Data mode: ${input.mode === "fixture" ? "synthetic fixture (not live)" : "live read-only"}`,
     `- Condition ${input.condition}: ${conditionLabel(input.condition)}`,
     `- Result: ${run.status}`,
@@ -177,9 +177,9 @@ if (input.mode === "live" && !input.liveAcknowledged) {
 }
 if (input.condition === "A") {
   if (input.json) {
-    safePrint({ experiment: "EXP-001", condition: "A", mode: "human_baseline", neoCrmRunPerformed: false });
+    safePrint({ experiment: "EXP-002", condition: "A", mode: "human_baseline", neoCrmRunPerformed: false });
   } else {
-    console.log("Condition A is the human Zoho baseline. Follow experiments/EXP-001-zoho-obsidian-relationship-brief/conditions/A-zoho-baseline.md; no NeoCRM adapter run is performed.");
+    console.log("Condition A is the human Zoho baseline. Follow experiments/EXP-002-zoho-obsidian-relationship-brief/conditions/A-zoho-baseline.md; no NeoCRM adapter run is performed.");
   }
   process.exit(0);
 }
@@ -230,7 +230,7 @@ const run = await runRelationshipBriefAgent({
 });
 
 const machineResult = {
-  experiment: "EXP-001",
+  experiment: "EXP-002",
   mode: input.mode,
   condition: input.condition,
   runId: run.runId,

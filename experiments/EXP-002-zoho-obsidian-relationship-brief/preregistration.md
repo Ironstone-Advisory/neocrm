@@ -1,4 +1,4 @@
-# EXP-001 preregistration
+# EXP-002 preregistration
 
 Complete and freeze before live runs.
 

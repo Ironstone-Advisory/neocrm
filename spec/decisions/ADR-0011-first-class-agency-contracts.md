@@ -6,7 +6,7 @@
 
 **Evidence maturity:** Planned
 
-**Validation plan:** EXP-001 / EVAL-002
+**Validation plan:** EXP-002 / EVAL-002
 
 ## Context
 
@@ -37,5 +37,5 @@ autonomous agents.
 - Runs are replayable and auditable without storing hidden chain-of-thought.
 - Multi-agent collaboration is explicit rather than simulated through a shared
   prompt transcript.
-- The EXP-001 reference path implements a bounded, single-Agent subset of these
+- The EXP-002 reference path implements a bounded, single-Agent subset of these
   contracts. It does not fully satisfy the multi-Agent collaboration decision.

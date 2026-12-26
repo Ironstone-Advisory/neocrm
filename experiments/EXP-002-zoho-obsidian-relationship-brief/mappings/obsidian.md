@@ -1,4 +1,4 @@
-# Obsidian mapping for EXP-001
+# Obsidian mapping for EXP-002
 
 Recommended opt-in front matter:
 

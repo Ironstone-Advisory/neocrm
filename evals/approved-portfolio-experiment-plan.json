@@ -39,5 +39,5 @@
     "time, human effort, model/tool/action cost, failure, reversal, and incident cost",
     "readable receipt and machine-audit completeness"
   ],
-  "claimBoundary": "EVAL-004 is a defined plan, not an implemented evaluator and not evidence that EXP-013 through EXP-025 have run. IMP-011 is schema/projection scaffolding only. CAP-001 and EXP-001 remain read-only."
+  "claimBoundary": "EVAL-004 is a defined plan, not an implemented evaluator and not evidence that EXP-013 through EXP-025 have run. IMP-011 is schema/projection scaffolding only. CAP-001 and EXP-002 remain read-only."
 }

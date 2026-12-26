@@ -85,7 +85,7 @@ Names below are the research-time working proposals. The decision review adopted
 
 ## Experiment program: usable, bounded slices
 
-The current slice is EXP-001 as already specified. The later jobs below now have separate Accepted experiment specifications with Planned implementation and evidence; they are not additions to EXP-001 or claims about the current implementation.
+The current slice is EXP-002 as already specified. The later jobs below now have separate Accepted experiment specifications with Planned implementation and evidence; they are not additions to EXP-002 or claims about the current implementation.
 
 ### User
 
@@ -94,10 +94,10 @@ A founder-seller or small B2B account team preparing for and following up on rea
 ### Systems
 
 - **Zoho CRM** — operational records and, only in later governed experiments, a target for a broad portfolio of registered workflows under scoped, revocable, time-bounded authority.
-- **Obsidian** — permissioned, human-owned notes, briefs, decisions, and knowledge artifacts under vault-root confinement; read-only for EXP-001.
+- **Obsidian** — permissioned, human-owned notes, briefs, decisions, and knowledge artifacts under vault-root confinement; read-only for EXP-002.
 - **NeoCRM** — semantic reconciliation, evidence, policy, conversational reasoning, recommendation, approval, and experiment measurement.
 
-### Current EXP-001 assistant jobs
+### Current EXP-002 assistant jobs
 
 1. “What do I need to know before I speak with this person?”
 2. “What changed since the last interaction?”
@@ -112,12 +112,12 @@ A founder-seller or small B2B account team preparing for and following up on rea
 8. “Preview exactly what would change in Zoho and what note could be written to Obsidian.”
 9. “After approval in a write-enabled experiment, verify the effect and give me a readable receipt.”
 
-### Current EXP-001 acceptance evidence
+### Current EXP-002 acceptance evidence
 
 - identity ambiguity stops private retrieval;
 - every material claim has provenance, authority, freshness, confidence, completeness, and epistemic treatment;
 - partial/denied sources remain visible;
-- the authenticated user's read authority is narrowed by the EXP-001 conditions, allowlists, purpose, and minimum-necessary context plan;
+- the authenticated user's read authority is narrowed by the EXP-002 conditions, allowlists, purpose, and minimum-necessary context plan;
 - no external write or durable memory occurs in the current CAP-001 boundary;
 - experiment-owned feedback and Outcome records remain distinct from CRM facts and durable conversational memory;
 - no transcript, email, note, or retrieved page can change tools, policy, authority, or plan state through embedded instructions.
@@ -133,7 +133,7 @@ A founder-seller or small B2B account team preparing for and following up on rea
 
 ## Evidence-gated sequence
 
-### Gate A — finish EXP-001 as designed
+### Gate A — finish EXP-002 as designed
 
 - Preserve the A: Zoho, B: NeoCRM + Zoho, C: NeoCRM + Zoho + permissioned Obsidian comparison.
 - Add only instrumentation and semantic clarifications necessary to measure trust, usefulness, source quality, time, error, and user correction.

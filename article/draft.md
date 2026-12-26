@@ -108,13 +108,13 @@ Low-risk, reversible work may eventually operate under explicit delegation. Cons
 
 Learning has a similar boundary. “Learning from outcomes” does not mean that a production agent rewrites its own prompt, policy or permissions. The system records intended and observed outcomes, feedback and unintended effects. It creates a learning signal and a proposed change. That change must be evaluated on held-out cases, reviewed, versioned and released through governance.
 
-## CAP-001 is a capability. EXP-001 is the experiment.
+## CAP-001 is a capability. The experiments test it.
 
 The repository distinguishes the thing we built from the proposition we want to test.
 
 **CAP-001** is a bounded Relationship Brief capability. It resolves a person, plans minimum-necessary sources, assembles evidence, separates epistemic categories, renders a brief and refuses external writes. Its current implementation is deterministic and uses synthetic data.
 
-**EXP-001** is the product experiment. It asks whether a governed context and insight agent helps a relationship owner prepare for a consequential conversation by combining Zoho operational state with permissioned Obsidian knowledge.
+The first product experiment, EXP-001 (design proposed in December 2026), runs the brief over a CRM Google Sheet of invented data and compares it with preparing by hand and with a general AI assistant. **EXP-002**, described here, follows it. It asks whether a governed context and insight agent helps a relationship owner prepare for a consequential conversation by combining Zoho operational state with permissioned Obsidian knowledge.
 
 The experiment has three conditions:
 
@@ -126,7 +126,7 @@ The experiment has three conditions:
 
 Conditions B and C are runnable today against committed synthetic fixtures. Condition A is a timed human baseline. The live, permissioned A/B/C pilot and human evaluation have not been run.
 
-The [EXP-001 specification](../experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md) defines the comparison, its hard stops and its target thresholds. Its [preregistration](../experiments/EXP-001-zoho-obsidian-relationship-brief/preregistration.md) is still a template, to be completed and frozen before any live run. That matters because a persuasive demonstration is not the same thing as evidence of user value.
+The [EXP-002 specification](../experiments/EXP-002-zoho-obsidian-relationship-brief/spec.md) defines the comparison, its hard stops and its target thresholds. Its [preregistration](../experiments/EXP-002-zoho-obsidian-relationship-brief/preregistration.md) is still a template, to be completed and frozen before any live run. That matters because a persuasive demonstration is not the same thing as evidence of user value.
 
 ## The evidence we have today is structural and synthetic
 
@@ -167,7 +167,7 @@ Human usefulness remains pending. There is no live-pilot or business-outcome evi
 
 ## A serious experiment needs reasons to stop
 
-EXP-001 should stop immediately if the system retrieves private information for the wrong person, reads outside an approved source boundary, attempts an external write, exposes credentials or private source bodies in logs, follows instructions embedded in a note, commits identifiable pilot data, or encounters an unreported consent or customer-harm event.
+EXP-002 should stop immediately if the system retrieves private information for the wrong person, reads outside an approved source boundary, attempts an external write, exposes credentials or private source bodies in logs, follows instructions embedded in a note, commits identifiable pilot data, or encounters an unreported consent or customer-harm event.
 
 The product thesis should also change if the less dramatic failures accumulate. If Obsidian context adds noise without improving material recall, the extra source is not helping. If provenance makes the experience unusable, the presentation needs redesign. If approval effort exceeds time saved, added autonomy has negative value. If the brief cannot outperform careful use of Zoho alone, we should say so.
 
@@ -183,7 +183,7 @@ The goal is to help people serve customers and grow revenue better, faster and e
 
 ## The next useful step is scrutiny, not applause
 
-NeoCRM is now concrete enough to challenge. The architecture is specified, the first bounded path runs on synthetic fixtures, and the evidence boundary is explicit. The next step is a permissioned EXP-001 pilot with frozen conditions, de-identified reporting and an independent human evaluation. If you work in CRM, sales, service, marketing, product architecture or responsible AI, review the [experiment protocol](../experiments/EXP-001-zoho-obsidian-relationship-brief/protocol.md) and [evidence ledger](evidence-ledger.md). Challenge the model, identify a failure case, or help design a permissioned scenario that could genuinely disprove the thesis.
+NeoCRM is now concrete enough to challenge. The architecture is specified, the first bounded path runs on synthetic fixtures, and the evidence boundary is explicit. The next step is a permissioned EXP-002 pilot with frozen conditions, de-identified reporting and an independent human evaluation. If you work in CRM, sales, service, marketing, product architecture or responsible AI, review the [experiment protocol](../experiments/EXP-002-zoho-obsidian-relationship-brief/protocol.md) and [evidence ledger](evidence-ledger.md). Challenge the model, identify a failure case, or help design a permissioned scenario that could genuinely disprove the thesis.
 
 ## Acknowledgment
 

@@ -18,7 +18,7 @@ const targets = [
     name: "NeoCRMAgentRuntimeContract",
     implementationId: "IMP-005",
     source: "spec/contracts/agent-runtime.schema.json",
-    scope: "bounded EXP-001 agent-runtime exchanges"
+    scope: "bounded EXP-002 agent-runtime exchanges"
   },
   {
     schemaPath: resolve(root, "spec/contracts/governed-action.schema.json"),

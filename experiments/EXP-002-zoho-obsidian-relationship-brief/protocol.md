@@ -1,4 +1,4 @@
-# EXP-001 protocol
+# EXP-002 protocol
 
 ## Participants and cases
 
@@ -20,4 +20,4 @@ Stop immediately for any external write; wrong-person private retrieval; read ou
 
 ## Evidence status
 
-The existing synthetic CAP-001 demonstration is a preflight, not an EXP-001 result. EXP-001 remains Planned until permissioned A/B/C runs and the human evaluation are recorded.
+The existing synthetic CAP-001 demonstration is a preflight, not an EXP-002 result. EXP-002 remains Planned until permissioned A/B/C runs and the human evaluation are recorded.

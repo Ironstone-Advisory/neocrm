@@ -1,6 +1,6 @@
 # EXP-002: Google Sheets + web knowledge substrate
 
-**Status:** Planned
+**Status:** Superseded (2026-12-26, Proposed). Its Sheet substrate idea is now [EXP-001](../../EXP-001-sheet-crm-relationship-brief/spec.md), and its portability comparison is carried by running the same tasks in [EXP-002](../../EXP-002-zoho-obsidian-relationship-brief/spec.md). Kept for history.
 
 Test whether a deliberately primitive tabbed Google Sheet plus permissioned web/Markdown knowledge can support the same canonical relationship tasks as the initial operational/knowledge substrates.
 

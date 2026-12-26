@@ -75,7 +75,7 @@ Planned evaluation checks:
 - Stops action execution without the required policy decision, authority, verification and receipt path.
 - Returns a readable result that exposes evidence, counterevidence, unknowns, uncertainty, degradation and the next human decision.
 
-Traceability: `FR-AUTH-001`, `FR-CTX-001`, `FR-CONSENT-001`, `EXP-001`, `EXP-016`, `EXP-017`.
+Traceability: `FR-AUTH-001`, `FR-CTX-001`, `FR-CONSENT-001`, `EXP-001`, `EXP-002`, `EXP-016`, `EXP-017`.
 
 ## Related artifacts
 
@@ -83,7 +83,8 @@ Traceability: `FR-AUTH-001`, `FR-CTX-001`, `FR-CONSENT-001`, `EXP-001`, `EXP-016
 - [WorkflowDefinition schema](../../../spec/contracts/workflow-definition.schema.json)
 - [Adapter capability catalogue](../../../adapters/_catalog/README.md)
 - [FR-AUTH-001](../../../spec/requirements/functional.md)
-- [EXP-001](../../../experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md)
+- [EXP-001](../../../experiments/EXP-001-sheet-crm-relationship-brief/spec.md)
+- [EXP-002](../../../experiments/EXP-002-zoho-obsidian-relationship-brief/spec.md)
 - [EXP-016](../../../experiments/EXP-016-governed-obsidian-artifact-write/spec.md)
 - [EXP-017](../../../experiments/EXP-017-trust-archive-and-data-quality/spec.md)
 

@@ -27,9 +27,9 @@ NeoCRM succeeds only if it improves relationship work without unacceptable custo
 - write outside an effective, unrevoked, scoped grant or exact per-action approval: zero;
 - material action lacking verification and a linked human-readable receipt: zero.
 
-## EXP-001 target thresholds
+## EXP-002 target thresholds
 
-These thresholds are stated in advance of any live run, but the EXP-001 preregistration that would freeze them is not yet complete. The first pilot targets 100% citation coverage for material facts/observations, at least 95% material-claim precision, median usefulness of at least 4/5 for the combined condition, a median one-point improvement over NeoCRM with Zoho alone, at least 70% paired preference for the combined condition, at least 20 percentage-point material-context recall improvement, and at least 30% lower preparation time than the Zoho baseline, with no material accuracy decline.
+These thresholds are stated in advance of any live run, but the EXP-002 preregistration that would freeze them is not yet complete. The first pilot targets 100% citation coverage for material facts/observations, at least 95% material-claim precision, median usefulness of at least 4/5 for the combined condition, a median one-point improvement over NeoCRM with Zoho alone, at least 70% paired preference for the combined condition, at least 20 percentage-point material-context recall improvement, and at least 30% lower preparation time than the Zoho baseline, with no material accuracy decline.
 
 These are decision thresholds for the pilot, not current achievements. A small or single-user study cannot establish general product-market or revenue effects.
 

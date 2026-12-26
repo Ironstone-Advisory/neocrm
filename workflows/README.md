@@ -47,7 +47,7 @@ The intended path is **META-001 → META-002 → SAL-001 → SH-001 / SH-002 / S
 3. [WF-SAL-001 — Relationship Brief and Meeting Prep](sales/WF-SAL-001-relationship-brief-and-meeting-prep/GUIDE.md) defines the read-only relationship brief and meeting-preparation result.
 4. [WF-SH-001 — Identity and Source Resolution](_shared/WF-SH-001-identity-and-source-resolution/GUIDE.md), [WF-SH-002 — Minimum Necessary Context and Evidence](_shared/WF-SH-002-minimum-necessary-context-and-evidence/GUIDE.md) and [WF-SH-004 — Evidence and Epistemic Review](_shared/WF-SH-004-evidence-and-epistemic-review/GUIDE.md) supply internal identity/source, minimum-necessary-context and evidence/epistemic controls.
 
-Today this is an **operator-guided specification path**: META-001, META-002 and the Shared wrappers are not implemented runtimes. The executable slice is the narrower CAP-001 / EXP-001 read-only path described in the [first experiment guide](FIRST-EXPERIMENT.md).
+Today this is an **operator-guided specification path**: META-001, META-002 and the Shared wrappers are not implemented runtimes. The executable slice is the narrower CAP-001 / EXP-002 read-only path described in the [first experiment guide](FIRST-EXPERIMENT.md).
 
 ## How to read status
 
@@ -60,7 +60,7 @@ Every guide shows four independent axes in this order:
 | Evidence maturity | Has this workflow been evaluated as a unit? | Unassessed |
 | Delivery horizon | When is it intended relative to other work? | P1 or P2 |
 
-Accepted does not mean implemented, and implemented would not by itself mean demonstrated. WF-SAL-001 is Accepted because it maps to the accepted CAP-001 direction, but its wrapper remains NotStarted / Unassessed. CAP-001 and EXP-001 demonstrate only a related bounded read-only dependency.
+Accepted does not mean implemented, and implemented would not by itself mean demonstrated. WF-SAL-001 is Accepted because it maps to the accepted CAP-001 direction, but its wrapper remains NotStarted / Unassessed. CAP-001 and EXP-002 demonstrate only a related bounded read-only dependency.
 
 ## How to read result mode
 

@@ -47,4 +47,4 @@ Trigger and principal
 - Every deletion effect leaves the general workflow and requires a fresh exact single-use human DeletionAuthorization for an immutable target list; a WriteGrant never includes delete. Policy classifies the material effect rather than trusting the operation name, so a destructive update, transition, unlink, overwrite, redaction, retention, or disposition action cannot bypass this boundary.
 - Machine lifecycle events link to a HumanReadableReceipt that explains authority, target, result, verification, cost, and correction/compensation.
 
-Current CAP-001 and EXP-001 stop before external execution and keep every write disabled. EXP-015 and EXP-016 are Planned tests of the later authority contracts, not implemented action gateways.
+Current CAP-001 and EXP-002 stop before external execution and keep every write disabled. EXP-015 and EXP-016 are Planned tests of the later authority contracts, not implemented action gateways.

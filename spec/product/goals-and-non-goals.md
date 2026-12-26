@@ -8,8 +8,8 @@
 - Make Agent, Goal, Plan, Run, Delegation, Context, PolicyDecision, Approval, Action, Outcome, LearningSignal, Consent, and Preference first-class.
 - Preserve one canonical relationship model across sales, service, and engagement perspectives.
 - Demonstrate a safe read-only relationship brief with identity-first, minimum-necessary retrieval, provenance, uncertainty, and no external writes.
-- Run EXP-001 as a controlled comparison of Zoho baseline, NeoCRM over Zoho, and NeoCRM over Zoho plus permissioned Obsidian context.
-- Preserve CAP-001 and EXP-001 as read-only evidence while specifying later authority separately.
+- Run EXP-002 as a controlled comparison of Zoho baseline, NeoCRM over Zoho, and NeoCRM over Zoho plus permissioned Obsidian context.
+- Preserve CAP-001 and EXP-002 as read-only evidence while specifying later authority separately.
 
 ## P1 goals
 

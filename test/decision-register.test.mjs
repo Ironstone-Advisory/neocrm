@@ -21,15 +21,15 @@ test("preserves the modified authority and multi-workflow decisions", async () =
   assert.match(register, /general or time-bounded WriteGrant never includes `delete`/i);
 });
 
-test("keeps CAP-001 and EXP-001 read-only while later write experiments remain planned", async () => {
-  const [readme, exp001, exp015, eval004] = await Promise.all([
+test("keeps CAP-001 and EXP-002 read-only while later write experiments remain planned", async () => {
+  const [readme, exp002, exp015, eval004] = await Promise.all([
     read("README.md"),
-    read("experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md"),
+    read("experiments/EXP-002-zoho-obsidian-relationship-brief/spec.md"),
     read("experiments/EXP-015-multi-workflow-zoho-write/spec.md"),
     read("evals/approved-portfolio-experiment-plan.json")
   ]);
-  assert.match(readme, /CAP-001[^\n]+EXP-001[^\n]+read-only/i);
-  assert.match(exp001, /read-only/i);
+  assert.match(readme, /CAP-001[^\n]+EXP-002[^\n]+read-only/i);
+  assert.match(exp002, /read-only/i);
   assert.match(exp015, /\*\*Status:\*\* Planned/);
   assert.match(eval004, /defined plan, not an implemented evaluator/i);
 });

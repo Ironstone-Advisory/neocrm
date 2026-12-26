@@ -33,6 +33,6 @@ NeoCRM should help a relationship owner:
 
 ## Current evidence boundary
 
-The repository currently implements a synthetic deterministic CAP-001 context probe plus a thin, read-only EXP-001 reference path with production-shaped Zoho and Obsidian adapters. The committed evidence is fixture-based: no permissioned live Zoho tenant or private Obsidian vault run has been recorded. The slice performs no production model reasoning, durable memory, proactive work, external writes, multi-Agent collaboration, or production learning. Broader product statements are specifications and hypotheses until independently evidenced.
+The repository currently implements a synthetic deterministic CAP-001 context probe plus a thin, read-only EXP-002 reference path with production-shaped Zoho and Obsidian adapters. The committed evidence is fixture-based: no permissioned live Zoho tenant or private Obsidian vault run has been recorded. The slice performs no production model reasoning, durable memory, proactive work, external writes, multi-Agent collaboration, or production learning. Broader product statements are specifications and hypotheses until independently evidenced.
 
 Accepted experimental authority does not change that evidence boundary. Later experiments may receive scoped, revocable, time-bounded non-delete WriteGrants; each deletion always requires fresh exact human authorization for an immutable target list. No such gateway is implemented in the current slice.

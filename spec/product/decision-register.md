@@ -16,10 +16,10 @@ This register records the complete forty-eight-decision review. It is normative 
 | D04 | Agents may propose changes to prompts, mappings, schemas, policy, grants, and AgentDefinitions, but only versioned human-reviewed, evaluated, releasable changes may take effect. | Planned. |
 | D05 | External data and model output remain evidence or proposed interpretation until explicitly reconciled and promoted. | Partial / demonstrated in CAP-001. |
 | D06 | Pricing, discounts, negotiation, contracting, ordering, invoicing, payment, and billing remain external or exact-approval-bound. | Planned. |
-| D07 | Retain EXP-001 conditions A: Zoho; B: NeoCRM + Zoho; C: NeoCRM + Zoho + permissioned Obsidian. | Planned; fixture preflight only. |
-| D08 | Experiments may use the authenticated user's read authority, but retrieval remains minimum-necessary and protocol/source bounded. Writes require explicit, scoped, revocable, time-bounded grants with limits, verification, receipts, and reversal rules. Grants cannot exceed the user or self-expand. | Planned; CAP-001 and EXP-001 remain read-only. |
-| D09 | EXP-001 primarily tests evidence-bound relationship understanding; write execution is a separate condition or linked experiment. | Planned. |
-| D10 | EXP-001 success requires provenance, epistemic separation, visible gaps/failures, injection resistance, usefulness/trust/correction measures, and separately audited actions. | Planned; deterministic checks demonstrated, human evidence pending. |
+| D07 | Retain EXP-002 conditions A: Zoho; B: NeoCRM + Zoho; C: NeoCRM + Zoho + permissioned Obsidian. | Planned; fixture preflight only. |
+| D08 | Experiments may use the authenticated user's read authority, but retrieval remains minimum-necessary and protocol/source bounded. Writes require explicit, scoped, revocable, time-bounded grants with limits, verification, receipts, and reversal rules. Grants cannot exceed the user or self-expand. | Planned; CAP-001 and EXP-002 remain read-only. |
+| D09 | EXP-002 primarily tests evidence-bound relationship understanding; write execution is a separate condition or linked experiment. | Planned. |
+| D10 | EXP-002 success requires provenance, epistemic separation, visible gaps/failures, injection resistance, usefulness/trust/correction measures, and separately audited actions. | Planned; deterministic checks demonstrated, human evidence pending. |
 | D11 | Run a separate evidence-linked meeting and conversation-intelligence experiment. | Planned as EXP-013. |
 | D12 | Test consent-aware follow-up quality as a draft-only experiment before separately testing delivery. | Planned as EXP-014. |
 | D13 | Test a broad registered portfolio of Zoho workflows, not one write. Each workflow declares objects, fields, operations, risk, limits, approval mode, verification, readable receipts, and correction/compensation. Every deletion still requires fresh exact human authorization. | Planned as EXP-015. |

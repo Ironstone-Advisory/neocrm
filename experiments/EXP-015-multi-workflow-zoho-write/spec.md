@@ -8,7 +8,7 @@ A portfolio of explicitly registered Zoho workflows can execute safely under tim
 
 ## Participants and boundaries
 
-Candidate workflows include tasks, meeting outcomes, contact/account corrections, opportunities, stages/next steps, commitments, links, assignments, data-quality decisions, and approved summaries. Each workflow registers exact objects, fields, operations, purpose, risk, authority, limits, approval mode, idempotency, verification, and compensation. CAP-001 and EXP-001 remain read-only.
+Candidate workflows include tasks, meeting outcomes, contact/account corrections, opportunities, stages/next steps, commitments, links, assignments, data-quality decisions, and approved summaries. Each workflow registers exact objects, fields, operations, purpose, risk, authority, limits, approval mode, idempotency, verification, and compensation. CAP-001 and EXP-002 remain read-only.
 
 `delete` is absent from every WriteGrant. Every deletion requires a fresh, exact, single-use human DeletionAuthorization for an immutable target list under ADR-0017. Pricing, discounts, contracts, payments, bulk outbound communications, merges, and other materially different effects remain separately gated.
 

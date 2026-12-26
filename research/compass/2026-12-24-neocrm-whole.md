@@ -4,6 +4,8 @@
 **Reviewer:** Claude (Anthropic), for Rob Tyrie, Ironstone Advisory · **Method:** Bullshit Compass v2 master review prompt v1.2 (`Ironstone-Advisory/bullshit-compass-v2`, `prompts/bullshit-compass-master-prompt.txt`), twelve dimensions, Standard depth, external verification On for selected claims.
 **Independence:** this reviewer did not write the material under review, but the same model family (Claude) drafted much of it and ran the earlier gates on PRs #7 and #8. Treat this as independent of those sessions, not independent of the model.
 
+**Numbering note (2026-12-26):** this review predates the proposed renumbering. Its EXP-001 is the Zoho and Obsidian experiment, now proposed as EXP-002.
+
 ## A. Verdict
 
 NeoCRM conveys a clear, unusually honest design: the README, thesis, article and evidence ledger say plainly that the only evidence is a deterministic, synthetic, read-only slice. The most consequential weakness is not fog in the language; it is that the planning has run three months ahead of any product evidence, and that the one experiment meant to supply it (EXP-001) is not yet designed to separate NeoCRM's value from the value of any summary. A few claims also read stronger than their support ("preregisters", "validates", "already defines"). Overall concern: **Moderate**. Confidence: **Medium**.

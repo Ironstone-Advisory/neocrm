@@ -1,4 +1,4 @@
-# Zoho mapping for EXP-001
+# Zoho mapping for EXP-002
 
 | Zoho source | Canonical interpretation | Rule |
 | --- | --- | --- |

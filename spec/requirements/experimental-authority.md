@@ -7,4 +7,4 @@
 - **SAFE-GRANT-001** — A grant MUST NOT exceed the principal's authority; an Agent MUST NOT create, broaden, renew, transfer, or approve its own grant. Expired, revoked, ambiguous, out-of-scope, over-budget, or unverifiable work MUST fail closed.
 - **SAFE-DELETE-001** — General approval, role membership, workflow enrollment, standing instruction, timed WriteGrant, or approval of a similar deletion MUST NOT satisfy deletion authorization. A changed target list invalidates authorization; each retry after an uncertain outcome requires verification and, unless confirmed not executed, human resolution before another delete attempt.
 
-The normative machine-readable scaffold is [`../contracts/governed-action.schema.json`](../contracts/governed-action.schema.json). CAP-001 and EXP-001 remain read-only; these requirements authorize only explicitly registered later experiments.
+The normative machine-readable scaffold is [`../contracts/governed-action.schema.json`](../contracts/governed-action.schema.json). CAP-001 and EXP-002 remain read-only; these requirements authorize only explicitly registered later experiments.

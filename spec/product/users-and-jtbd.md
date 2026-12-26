@@ -4,7 +4,7 @@
 
 ## Primary initial user
 
-A relationship-owning advisor, account leader, seller, service lead, or founder who prepares for consequential conversations while context is split across operational records and personal or team knowledge. EXP-001 initially uses Rob at Ironstone as the pilot relationship owner; this does not establish general market fit.
+A relationship-owning advisor, account leader, seller, service lead, or founder who prepares for consequential conversations while context is split across operational records and personal or team knowledge. EXP-002 initially uses Rob at Ironstone as the pilot relationship owner; this does not establish general market fit.
 
 > When I am preparing to speak with someone, help me reconstruct what matters now, distinguish evidence from uncertainty, and plan a useful conversation without searching multiple systems or risking an external change.
 

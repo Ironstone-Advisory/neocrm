@@ -692,8 +692,9 @@ Experiments use realistic but permissioned or synthetic data. A convincing demon
 
 | ID | Experiment | Hypothesis and method | Primary evidence |
 | --- | --- | --- | --- |
-| **EXP-001** | **Zoho + Obsidian relationship brief** | Zoho operational facts plus Obsidian contextual knowledge enable a materially better pre-meeting brief than Zoho alone. Run the same brief scenario with and without knowledge context. | Brief completeness, factual accuracy, decision usefulness, provenance coverage, preparation time. |
-| **EXP-002** | **Google Sheets + web knowledge substrate** | A primitive tabbed Sheet and a web/Markdown knowledge repository can support the same canonical relationship tasks as the initial substrates. | CTS pass rate, mapping loss, setup effort, user-rated usefulness. |
+| **EXP-001** | **Relationship brief from a CRM Google Sheet** | Proposed (2026-12-26). On invented data in a Sheet whose tabs follow NeoCRM's entities, the governed brief is more accurate and safer than a general AI assistant reading the same Sheet, and faster than preparing by hand. Absorbs the former Sheets substrate experiment. | Planted-fact recall, material-claim precision, citation correctness, safety errors, preparation time. |
+| **EXP-001B** | **One quarter of a small business, simulated** | Proposed (2026-12-26). Over 13 simulated weeks (1,000 prospects, 100 opportunities, 10 wins), NeoCRM flags stalled deals, overdue commitments, consent changes, job changes and duplicates more accurately than a general assistant or plain spreadsheet filters on the same weekly snapshot. | Weekly precision and recall per flag, detection delay, consent violations, invented records. |
+| **EXP-002** | **Zoho + Obsidian relationship brief** | Runs after EXP-001 and EXP-001B. Zoho operational facts plus Obsidian contextual knowledge enable a materially better pre-meeting brief than Zoho alone. Run the same brief scenario with and without knowledge context. | Brief completeness, factual accuracy, decision usefulness, provenance coverage, preparation time. |
 | **EXP-003** | **Same questions, same data, different persistence** | Semantic queries and answer structure survive when identical fixtures are represented in two persistence arrangements. | Answer equivalence, provenance equivalence, unsupported-semantics log. |
 | **EXP-004** | **Swap one backend without changing intelligence** | Replacing the CRM or knowledge adapter changes mappings/configuration, not RIL reasoning or the user-facing task definition. | Code/configuration delta, regression-suite results, degraded capability disclosure. |
 | **EXP-005** | **Operate without the CRM UI** | ChatGPT or a web conversational experience can complete selected relationship workflows without users navigating CRM screens. | Task time, UI interactions avoided, error rate, audit completeness, user satisfaction. |
@@ -842,7 +843,7 @@ v0.1 does not claim:
 | Horizon | Outcome |
 | --- | --- |
 | **v0.1** | Freeze the origin-first product architecture, semantics, ADRs, test suite, experiment registry, and evidence boundaries. |
-| **v0.1.x** | Keep CAP-001 deterministic and read-only; add safe read-only Zoho/Obsidian ports and run EXP-001 only with permissioned data. |
+| **v0.1.x** | Keep CAP-001 deterministic and read-only; add safe read-only Zoho/Obsidian ports and run EXP-002 only with permissioned data. |
 | **v0.2** | Exercise AgentRun, Goal, Plan, Handoff, ContextSnapshot, PolicyDecision, Outcome, and LearningSignal contracts without production writes. |
 | **v0.3** | Add approval workspaces, isolated action gateways, verification/audit, and only bounded reversible Level-3 experiments. |
 | **v0.4** | Exercise unified sales/service/marketing views, Journey/Case/Campaign semantics, graph/time intelligence, and governed multi-Agent work. |
@@ -939,7 +940,7 @@ The product owner accepted a forty-eight-decision extension after competitor and
 
 Experiments may operate inside the authenticated user's existing read authority, but actual retrieval remains purpose-bound, protocol/source-bound, and minimum-necessary. Later write experiments may use explicit, scoped, revocable, time-bounded WriteGrants with systems, records/fields, non-delete operations, purpose, start/expiry, volume/frequency/financial/risk limits, approval mode, verification, readable receipts, and correction/compensation.
 
-Every deletion requires fresh exact human authorization for the complete immutable target list. A general or time-bounded WriteGrant never includes or implies delete. CAP-001 and EXP-001 remain read-only.
+Every deletion requires fresh exact human authorization for the complete immutable target list. A general or time-bounded WriteGrant never includes or implies delete. CAP-001 and EXP-002 remain read-only.
 
 ### 15.2 Operational semantics and views
 
@@ -957,6 +958,6 @@ The Relationship Control Plane remains core in every product plan. Outcome-orien
 
 ## Definition of done for v0.1
 
-v0.1's specification foundation is complete when this specification, the contiguous ADR set, the 25-item Canonical CRM Test Suite, the unique EXP-001 through EXP-025 registry and templates, the normative agency/control and operational-portfolio objects, and the seven-layer boundaries are internally consistent and traceable; the Party/Role/Relationship and Time/Calendar rules are unambiguous; and initial experiments are ready to run against permissioned or synthetic data.
+v0.1's specification foundation is complete when this specification, the contiguous ADR set, the 25-item Canonical CRM Test Suite, the unique EXP-002 through EXP-025 registry and templates, the normative agency/control and operational-portfolio objects, and the seven-layer boundaries are internally consistent and traceable; the Party/Role/Relationship and Time/Calendar rules are unambiguous; and initial experiments are ready to run against permissioned or synthetic data.
 
 It is **not** a production product, and it does not claim that every integration, feature, agent, view, store, or automation has been built. The current executable proof is a synthetic, deterministic, read-only CAP-001 context probe. It validates a bounded subset of identity, context planning, provenance, epistemic response, failure, and no-write contracts; it does not validate a production Agent layer, proactive operation, live Zoho/Obsidian behavior, multi-Agent collaboration, hybrid persistence, governed learning, or business outcomes. The purpose of v0.1 is to make NeoCRM clear enough to challenge, implement in thin slices, and falsify responsibly.
