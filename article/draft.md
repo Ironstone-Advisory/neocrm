@@ -126,7 +126,7 @@ The experiment has three conditions:
 
 Conditions B and C are runnable today against committed synthetic fixtures. Condition A is a timed human baseline. The live, permissioned A/B/C pilot and human evaluation have not been run.
 
-The [EXP-001 specification](../experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md) preregisters the comparison and its hard stops. That matters because a persuasive demonstration is not the same thing as evidence of user value.
+The [EXP-001 specification](../experiments/EXP-001-zoho-obsidian-relationship-brief/spec.md) defines the comparison, its hard stops and its target thresholds. Its [preregistration](../experiments/EXP-001-zoho-obsidian-relationship-brief/preregistration.md) is still a template, to be completed and frozen before any live run. That matters because a persuasive demonstration is not the same thing as evidence of user value.
 
 ## The evidence we have today is structural and synthetic
 

@@ -16,4 +16,4 @@ EVAL-002 records deterministic implementation evidence for the read-only EXP-001
 
 ## Evidence boundary
 
-Human evaluation is pending. No live Zoho tenant, private Obsidian vault, permissioned customer scenario, Condition A timing, paired B/C usefulness score, business Outcome, production security, or production readiness has been demonstrated. EXP-001 therefore remains **Planned** and its preregistered success thresholds remain unevaluated.
+Human evaluation is pending. No live Zoho tenant, private Obsidian vault, permissioned customer scenario, Condition A timing, paired B/C usefulness score, business Outcome, production security, or production readiness has been demonstrated. EXP-001 therefore remains **Planned** and its stated success thresholds remain unevaluated. Its preregistration is not yet completed or frozen.

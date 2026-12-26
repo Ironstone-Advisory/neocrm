@@ -909,7 +909,7 @@ The report also provides useful resistance to architectural enthusiasm.
 
 ### 14.4 Synthesis
 
-The report validates NeoCRM's basic direction while sharpening its burden of proof. A modern CRM cannot be only a database and UI; it requires semantic customer state, context, workflow, agents, governance, and measured outcomes. But an "AI-first CRM" with weak data ownership, opaque provenance, uncontrolled action, or no economic test is merely high-speed uncertainty.
+The report, which is not yet committed to this repository for review, is consistent with NeoCRM's basic direction while sharpening its burden of proof. A modern CRM cannot be only a database and UI; it requires semantic customer state, context, workflow, agents, governance, and measured outcomes. But an "AI-first CRM" with weak data ownership, opaque provenance, uncontrolled action, or no economic test is merely high-speed uncertainty.
 
 NeoCRM's answer is deliberate modularity:
 
